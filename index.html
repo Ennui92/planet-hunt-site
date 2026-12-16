@@ -1,0 +1,208 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Planet hunt · That dot might be a planet</title>
+<meta name="description" content="A possible Earth-sized planet around the star TOI-1438, found in NASA's public TESS data with a search that runs on a home PC. A candidate, not a confirmed planet.">
+<link rel="canonical" href="https://ennui92.github.io/planet-hunt-site/">
+<meta name="theme-color" content="#16213a">
+<meta property="og:type" content="website">
+<meta property="og:title" content="That dot might be a planet">
+<meta property="og:description" content="Every 2.46 days a star called TOI-1438 gets 0.01% dimmer. As far as I can tell, nobody had reported it.">
+<meta property="og:image" content="https://ennui92.github.io/planet-hunt-site/assets/og.png">
+<meta property="og:url" content="https://ennui92.github.io/planet-hunt-site/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Next:ital,wght@0,400;0,600;0,800;1,400&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Report","name":"TOI-1438: a possible third transiting planet at 2.4618 days","identifier":"https://doi.org/10.5281/zenodo.25283176","datePublished":"2026-12-16","author":{"@type":"Person","name":"Ermis Zacharopoulos","url":"https://ermis.dev"}}
+</script>
+<style>
+/* Two colours only: the night, and the light of the star (an orange dwarf, drawn a little warmer than it is). */
+:root{--night:#16213a;--night-2:#2c3b5f;--star:#ffcf94;--limb:#e59a58;--pale:#f6ecdc;--pale-2:#b9bfd0;--ink:#16213a;--ink-2:#4a3d35;--rule:rgba(22,33,58,.28)}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--star);color:var(--ink);font:400 1.125rem/1.6 "Atkinson Hyperlegible Next","Segoe UI",sans-serif}
+a{color:inherit;text-underline-offset:.18em;text-decoration-thickness:.08em}
+a:focus-visible,button:focus-visible{outline:3px solid currentColor;outline-offset:4px;border-radius:2px}
+.sky{background:var(--night);color:var(--pale);overflow:hidden}
+.top{display:flex;justify-content:space-between;gap:1rem;padding:1.1rem clamp(1.1rem,4vw,3.5rem);font-size:1rem;color:var(--pale-2)}
+.top a{text-decoration:none}.top a:hover{text-decoration:underline}
+h1{margin:clamp(.6rem,2vw,1.4rem) clamp(1.1rem,4vw,3.5rem) 0;font-weight:800;font-size:clamp(2.7rem,7.4vw,6.4rem);line-height:.98;letter-spacing:-.028em;text-wrap:balance}
+.stage{position:relative}
+.lede{position:absolute;left:clamp(1.1rem,4vw,3.5rem);top:clamp(1.6rem,3.2vw,2.8rem);width:min(21.5rem,29vw);z-index:2}
+.lede p{margin:0 0 1.25rem}
+.btn{display:inline-block;background:var(--star);color:var(--ink);font-weight:600;text-decoration:none;padding:.72rem 1.15rem;border-radius:3px}
+.btn:hover{background:#ffdcae}
+.facts{position:absolute;right:clamp(1.1rem,4vw,3.5rem);top:clamp(1.6rem,3.2vw,2.8rem);width:min(17rem,24vw);margin:0;z-index:2}
+.facts div{padding:.5rem 0;border-bottom:1px solid var(--night-2)}
+.facts div:first-child{padding-top:0}.facts div:last-child{border:0}
+.facts dt{color:var(--pale-2);font-size:1rem;line-height:1.35}.facts dd{margin:0;font-weight:600;font-size:1.25rem;line-height:1.3}
+svg{display:block;width:100%;touch-action:pan-y;cursor:ew-resize;font-family:inherit}
+.cap{margin:0;padding:.4rem clamp(1.1rem,4vw,3.5rem) 1.8rem;color:var(--pale-2);font-size:1rem}
+main{max-width:73rem;margin:0 auto;padding:clamp(2.2rem,5vw,4.5rem) clamp(1.1rem,4vw,3.5rem)}
+section.row{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,8fr);gap:1rem clamp(1.5rem,5vw,4.5rem);padding:clamp(1.8rem,4vw,3.2rem) 0;border-top:2px solid var(--ink)}
+h2{margin:0;font-weight:800;font-size:clamp(1.7rem,3.1vw,2.5rem);line-height:1.08;letter-spacing:-.018em;text-wrap:balance}
+.row p{margin:0 0 1.05rem;max-width:38rem}.row p:last-child{margin-bottom:0}
+ul.tests,ol.steps{margin:0;padding:0;list-style:none;max-width:41rem}
+.tests li,.steps li{padding:.95rem 0;border-top:1px solid var(--rule)}
+.tests li:first-child,.steps li:first-child{border-top:0;padding-top:0}
+.tests b,.steps b{display:block;font-weight:800;font-size:1.22rem;line-height:1.3}
+.steps{counter-reset:s}.steps li{counter-increment:s;display:grid;grid-template-columns:2.4rem 1fr}
+.steps li::before{content:counter(s);font-weight:800;font-size:1.22rem;line-height:1.3}
+footer{background:var(--night);color:var(--pale-2);padding:2.4rem clamp(1.1rem,4vw,3.5rem) 3rem}
+footer p{max-width:46rem;margin:0 0 .9rem;font-size:1rem}footer a{color:var(--pale)}
+@media (max-width:60rem){
+  .lede,.facts{position:static;width:auto;padding:0 clamp(1.1rem,4vw,3.5rem)}
+  .lede{padding-top:1.2rem;max-width:40rem}
+  .stage{display:flex;flex-direction:column}.facts{order:3;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 1.5rem;padding-top:.4rem;padding-bottom:1.6rem}
+  .facts div:first-child{padding-top:.5rem}.facts div:nth-last-child(2){border:0}
+  .cap{padding-bottom:.6rem}
+  section.row{grid-template-columns:minmax(0,1fr)}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+<script defer src="https://ermis-tally.zach-ermis.workers.dev/t.js"></script>
+</head>
+<body>
+
+<div class="sky">
+  <div class="top"><a href="https://ermis.dev">Ermis Zacharopoulos</a><span>Planet hunt, since December 2026</span></div>
+  <h1>That dot might be a planet.</h1>
+  <div class="stage">
+    <div class="lede">
+      <p>Every 2.46 days a star called TOI-1438 gets 0.01% dimmer for about two hours. As far as I can tell nobody had reported it. I published it on 16 December 2026, so now somebody has.</p>
+      <a class="btn" href="https://doi.org/10.5281/zenodo.25283176">Read the report</a>
+    </div>
+    <svg id="fig" role="img" aria-label="A star with a tiny dot crossing it. Below, the measured brightness of the star over six hours: level, then about 0.011 percent lower while the dot is in front of the star, then level again."></svg>
+    <p class="cap">Star and dot are to scale. Every grey point is four minutes of real data, from 325 crossings laid on top of each other. Drag to move the dot.</p>
+    <dl class="facts">
+      <div><dt>If it is a planet, its size is</dt><dd>0.88 Earths</dd></div>
+      <div><dt>A year there lasts</dt><dd>2.46 days</dd></div>
+      <div><dt>It is roughly</dt><dd>960 °C</dd></div>
+      <div><dt>From here it is</dt><dd>361 light years</dd></div>
+    </dl>
+  </div>
+</div>
+
+<main>
+  <section class="row">
+    <h2>How this started</h2>
+    <div>
+      <p>On a Monday I asked Claude how realistic it is for someone who knows nothing about astronomy to find a planet. On the Wednesday there was an upload form with my name on it.</p>
+      <p>The data is not secret. NASA's TESS telescope measures how bright stars are, every two minutes, and puts everything online. Two planets around this star were already known, at 5.1 and 9.4 days. <a href="https://arxiv.org/abs/2508.21533">The paper about them</a> does not describe a search for more.</p>
+      <p>So we looked closer in. One dip on its own is invisible, the star flickers more than that by itself. Put 325 of them on top of each other and there is a shape.</p>
+    </div>
+  </section>
+
+  <section class="row">
+    <h2>How we tried to break it</h2>
+    <ul class="tests">
+      <li><b>Shuffled the data 2,000 times.</b> Then searched every copy. The best that luck managed was a strength of 7.5. This has 9.6.</li>
+      <li><b>Cut the data in half.</b> Each half finds it without being told where to look.</li>
+      <li><b>Used somebody else's numbers.</b> MIT turns the same pictures into brightness in its own way, and NASA has a second version made from the full images. The dip is in both.</li>
+      <li><b>Checked which star is dimming.</b> This one, to within 1.5 arcseconds, give or take 1.6.</li>
+      <li><b>Ran a different search program.</b> SHERLOCK, which astronomers use, picked 2.46 days by itself.</li>
+      <li><b>Did the standard sums for "it is something else".</b> About a 1% chance. The people who wrote that test trust it less for signals this faint, so keep some salt nearby.</li>
+    </ul>
+  </section>
+
+  <section class="row">
+    <h2>What could still kill it</h2>
+    <div>
+      <p>It is a candidate. It is not confirmed and nobody has reviewed it.</p>
+      <p>It is also very faint. One of the two position tests pointed 13 arcseconds away from the star. The same test misplaces confirmed planets this shallow by about as much, so I believe the other one, but it is in the report and you can disagree.</p>
+      <p>TESS comes back to this patch of sky on 10 May 2027. <b>If the planet is real, the first crossing after that is on 11 May at 18:36 UTC</b>, give or take eight minutes. I have a list of all of them until the end of 2028.</p>
+    </div>
+  </section>
+
+  <section class="row" id="how">
+    <h2>How the search works</h2>
+    <div>
+      <ol class="steps">
+        <li><span><b>Download a star.</b> Years of brightness measurements, one every two minutes.</span></li>
+        <li><span><b>Hide the planets everyone knows.</b> Their dips are deeper and would drown the rest.</span></li>
+        <li><span><b>Learn the star's mood.</b> Stars flicker, spin and have spots. The program works out what normal looks like for this one.</span></li>
+        <li><span><b>Try every orbit.</b> Half a day to 100 days. For this star that was 229,300 of them, which takes the graphics card about a second.</span></li>
+        <li><span><b>Ask a judge.</b> It learned the job on 452 fake planets hidden in real data, and on real data with nothing in it.</span></li>
+        <li><span><b>Try to break whatever is left.</b> That is the list above.</span></li>
+      </ol>
+      <p style="margin-top:1.4rem">On 100 stars it had never seen, it found 86% of the fake planets in the difficult range. The version before it managed 39% on the practice stars, which is why there is a version after it.</p>
+      <p>It runs on my PC at home. About 2,200 stars are done and 5,489 that already have a planet or a candidate are waiting.</p>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <p>Report and data: <a href="https://doi.org/10.5281/zenodo.25283176">doi.org/10.5281/zenodo.25283176</a>, free to reuse with credit. If you do this for a living and want to check it, please do.</p>
+  <p>Made from public data of NASA's TESS mission, through the Mikulski Archive for Space Telescopes. Claude, an AI model by Anthropic, wrote the search, the analysis and the report. I gave the directions and I am responsible for the result.</p>
+  <p><a href="https://ermis.dev">ermis.dev</a></p>
+</footer>
+
+<script>
+(function(){
+  var fine=[[-3.3,13],[-3.23,26],[-3.17,-12],[-3.1,-100],[-3.03,-13],[-2.97,37],[-2.9,-33],[-2.83,-26],[-2.77,-67],[-2.7,2],[-2.63,8],[-2.57,33],[-2.5,2],[-2.43,-21],[-2.37,-12],[-2.3,35],[-2.23,42],[-2.17,-86],[-2.1,-91],[-2.03,-34],[-1.97,97],[-1.9,43],[-1.83,119],[-1.77,-43],[-1.7,-89],[-1.63,47],[-1.57,-9],[-1.5,-42],[-1.43,-26],[-1.37,-42],[-1.3,-1],[-1.23,11],[-1.17,38],[-1.1,37],[-1.03,67],[-0.97,-3],[-0.9,-91],[-0.83,-47],[-0.77,-95],[-0.7,-114],[-0.63,-149],[-0.57,-27],[-0.5,-29],[-0.43,-105],[-0.37,-122],[-0.3,-63],[-0.23,-96],[-0.17,-168],[-0.1,-129],[-0.03,-111],[0.03,-116],[0.1,-92],[0.17,-132],[0.23,-154],[0.3,-131],[0.37,-60],[0.43,-192],[0.5,-52],[0.57,-39],[0.63,-117],[0.7,-160],[0.77,-157],[0.83,-53],[0.9,-52],[0.97,8],[1.03,-42],[1.1,-22],[1.17,69],[1.23,-5],[1.3,11],[1.37,-8],[1.43,49],[1.5,16],[1.57,-27],[1.63,-27],[1.7,-64],[1.77,44],[1.83,40],[1.9,-20],[1.97,34],[2.03,-30],[2.1,40],[2.17,22],[2.23,-27],[2.3,-15],[2.37,-27],[2.43,54],[2.5,-63],[2.57,-47],[2.63,40],[2.7,44],[2.77,-69],[2.83,5],[2.9,22],[2.97,17],[3.03,-5],[3.1,-1],[3.17,6],[3.23,-91],[3.3,20]];
+  var avg=[[-3.03,-24,25],[-2.7,-10,25],[-2.37,9,25],[-2.03,-15,25],[-1.7,5,25],[-1.37,-20,25],[-1.03,10,25],[-0.7,-87,25],[-0.37,-83,25],[-0.03,-123,25],[0.3,-134,25],[0.63,-105,25],[0.97,-32,25],[1.3,23,25],[1.63,-11,25],[1.97,13,25],[2.3,1,25],[2.63,-19,25],[3,7,22]];
+  /* fitted model: transit length 1.934 h, impact parameter 0.41, radius ratio 0.0098 */
+  var T=1.934,B=0.41,K=0.0098,edge=[[0,-111.8],[.2,-111.1],[.37,-108.7],[.49,-105.9],[.6,-101.9],[.71,-96.1],[.83,-86.9],[.89,-79.9],[.94,-66],[1,-24.8],[1.06,0]];
+  function model(t){t=Math.abs(t);for(var i=1;i<edge.length;i++)if(t<=edge[i][0]){var a=edge[i-1],b=edge[i];return a[1]+(b[1]-a[1])*(t-a[0])/(b[0]-a[0])}return 0}
+  var svg=document.getElementById('fig'),NS='http://www.w3.org/2000/svg',now=-3,W,H,S,cx,cy,R,yc,base,ppm,span,parts={};
+  function el(n,a,p){var e=document.createElementNS(NS,n);for(var k in a)e.setAttribute(k,a[k]);(p||svg).appendChild(e);return e}
+  function X(t){return cx+t*S}
+  function Y(v){return base-v*ppm}
+  function build(){
+    W=svg.clientWidth||innerWidth;var wide=W>960;span=wide?3.2:W>560?2.5:1.75;S=W/2/span;cx=W/2;
+    R=S*T/(2*Math.sqrt((1+K)*(1+K)-B*B));                          /* the star is exactly as wide as the dip is long */
+    cy=R+(wide?22:26);yc=cy+B*R;base=cy+R+(wide?74:66);ppm=(wide?.62:.5);H=base+215*ppm+34;
+    while(svg.firstChild)svg.removeChild(svg.firstChild);
+    svg.setAttribute('viewBox','0 0 '+W+' '+H);svg.style.height=H+'px';
+    var d=el('defs',{}),g=el('radialGradient',{id:'face'},d);
+    [[0,'#ffe2bb'],[.55,'#ffd29a'],[.85,'#f9b976'],[1,'#e59a58']].forEach(function(s){el('stop',{offset:s[0],'stop-color':s[1]},g)});
+    el('circle',{cx:cx,cy:cy,r:R,fill:'url(#face)'});
+    [[-T/2],[T/2]].forEach(function(e){el('line',{x1:X(e[0]),x2:X(e[0]),y1:yc+6,y2:base+150*ppm,stroke:'#2c3b5f','stroke-width':1.5})});
+    el('line',{x1:0,x2:W,y1:base,y2:base,stroke:'#2c3b5f','stroke-width':1.5});
+    el('line',{x1:0,x2:W,y1:Y(-100),y2:Y(-100),stroke:'#2c3b5f','stroke-width':1.5});
+    var pad=wide?56:18;
+    function lab(x,y,t,a){var e=el('text',{x:x,y:y,fill:'#b9bfd0','font-size':16,'text-anchor':a||'start'});e.textContent=t;return e}
+    lab(pad,base-40,'normal brightness');lab(pad,Y(-100)+(wide?46:44),'0.01% dimmer');
+    if(wide)lab(W-pad,base-40,'three hours later','end');
+    fine.forEach(function(p){if(Math.abs(p[0])<span)el('circle',{cx:X(p[0]),cy:Y(p[1]),r:2.2,fill:'#8d97b3'})});
+    var m='';for(var t=-span;t<=span+.001;t+=.02)m+=(m?'L':'M')+X(t).toFixed(1)+' '+Y(model(t)).toFixed(1);
+    el('path',{d:m,fill:'none',stroke:'#f6ecdc','stroke-width':2.5,'stroke-linejoin':'round'});
+    avg.forEach(function(p){if(Math.abs(p[0])<span){el('line',{x1:X(p[0]),x2:X(p[0]),y1:Y(p[1]-p[2]),y2:Y(p[1]+p[2]),stroke:'#ffcf94','stroke-width':2});el('circle',{cx:X(p[0]),cy:Y(p[1]),r:5,fill:'#ffcf94',stroke:'#16213a','stroke-width':1.5})}});
+    parts.line=el('line',{stroke:'#f6ecdc','stroke-width':1,'stroke-dasharray':'2 5'});
+    parts.ring=el('circle',{r:11,fill:'none','stroke-width':1.75});
+    parts.dot=el('circle',{r:Math.max(K*R,1.1)});
+    parts.mark=el('circle',{r:6.5,fill:'#16213a',stroke:'#f6ecdc','stroke-width':2.5});
+    draw();
+  }
+  function draw(){
+    var x=X(now),on=Math.abs(now)<T/2,v=model(now);
+    parts.dot.setAttribute('cx',x);parts.dot.setAttribute('cy',yc);parts.dot.setAttribute('fill',on?'#16213a':'#8d97b3');
+    parts.ring.setAttribute('cx',x);parts.ring.setAttribute('cy',yc);parts.ring.setAttribute('stroke',on?'#16213a':'#8d97b3');
+    parts.line.setAttribute('x1',x);parts.line.setAttribute('x2',x);parts.line.setAttribute('y1',yc+14);parts.line.setAttribute('y2',Y(v)-9);
+    parts.line.setAttribute('stroke',on?'#16213a':'#8d97b3');
+    parts.mark.setAttribute('cx',x);parts.mark.setAttribute('cy',Y(v));
+  }
+  var still=matchMedia('(prefers-reduced-motion:reduce)').matches,held=false,last=0,wait=0;
+  function go(e){var r=svg.getBoundingClientRect();now=Math.max(-span,Math.min(span,(e.clientX-r.left-cx)/S));draw()}
+  svg.addEventListener('pointerdown',function(e){held=true;go(e)});
+  svg.addEventListener('pointermove',function(e){if(e.pointerType==='mouse'||held){held=true;go(e)}});
+  ['pointerleave','pointerup','pointercancel'].forEach(function(n){svg.addEventListener(n,function(e){if(n!=='pointerup'||e.pointerType!=='mouse')held=false})});
+  function tick(ts){
+    var dt=Math.min(.05,(ts-last)/1000||0);last=ts;
+    if(!held&&!still){if(wait>0)wait-=dt;else{now+=dt*span*2/13;if(now>span){now=-span;wait=.6}}draw()}
+    requestAnimationFrame(tick);
+  }
+  var h=/^#t=(-?[\d.]+)$/.exec(location.hash);if(h)still=true;                  /* #t=0.4 freezes the dot there, for pictures */
+  build();now=h?+h[1]:still?.25:-span*.62;draw();
+  addEventListener('resize',build);
+  if(document.fonts&&document.fonts.ready)document.fonts.ready.then(build);
+  if(!still)requestAnimationFrame(tick);
+})();
+</script>
+</body>
+</html>
