@@ -10,10 +10,11 @@ Project page: **https://ennui92.github.io/planet-hunt-site/**
 
 Machine-readable: [`candidates.csv`](candidates.csv) (one row per signal: TIC number, period, mid-transit time, depth, duration, radius, sky position, false-positive probability, who reported it first, report link).
 
-What to watch next: [`next_passes.csv`](next_passes.csv) lists every predicted pass of these seven signals to the end of 2028, soonest first: start, middle and end in UTC, duration, timing error, depth, and where the star is. Only TOI-4998 and TOI-6640 have dips deep enough (0.17% and 0.14%) for a good ground-based telescope; the others are 0.05% or less and need a telescope in space.
+What to watch next: [`next_passes.csv`](next_passes.csv) lists every predicted pass of these eight signals to the end of 2028, soonest first: start, middle and end in UTC, duration, timing error, depth, and where the star is. Only TOI-4998, TOI-6640 and TOI-2215 have dips deep enough (0.17%, 0.14% and 0.12%) for a good ground-based telescope; the others are 0.05% or less and need a telescope in space.
 
 | Star | TIC | Period (d) | Radius (Earth) | False-positive probability | Status | Report |
 |---|---|---|---|---|---|---|
+| TOI-2215 | 425561347 | 14.24514 | 2.6 | 1.7% (no telescope image used); about 1 in 250 that it is noise | first report | [doi:10.5281/zenodo.25400479](https://doi.org/10.5281/zenodo.25400479) |
 | TOI-4998 | 76228620 | 24.52479 | 6.5 | 9% with a speckle image | first report | [doi:10.5281/zenodo.25394724](https://doi.org/10.5281/zenodo.25394724) |
 | TOI-6640 | 167654347 | 47.51440 | 2.8 | 1.6% (no high-resolution image exists) | first report | [doi:10.5281/zenodo.25327938](https://doi.org/10.5281/zenodo.25327938) |
 | TOI-4171 | 362223355 | 1.311817 | 1.8 | 2.5% with a speckle image | first report | [doi:10.5281/zenodo.25323672](https://doi.org/10.5281/zenodo.25323672) |
@@ -22,7 +23,7 @@ What to watch next: [`next_passes.csv`](next_passes.csv) lists every predicted p
 | LHS 1815 | 260004324 | 2.473408 | 0.5 | 0.6% with a speckle image | independent detection, first reported by Rollo (2026) | [doi:10.5281/zenodo.25294943](https://doi.org/10.5281/zenodo.25294943) |
 | TOI-1438 | 229650439 | 2.461784 | 0.9 | 1.0% with speckle images | independent detection, first reported by Doos (2026) | [doi:10.5281/zenodo.25283175](https://doi.org/10.5281/zenodo.25283175) |
 
-All seven are extra signals on stars that already have a known planet or candidate. "First report" means that, as far as we could find, nobody had presented the signal as a candidate before. Where another public search had seen the period in its raw or rejected output, the report says so and credits it.
+All eight are extra signals on stars that already have a known planet or candidate. "First report" means that, as far as we could find, nobody had presented the signal as a candidate before. Where another public search had seen the period in its raw or rejected output, the report says so and credits it.
 
 The false-positive probabilities come from TRICERATOPS (Giacalone et al. 2021). Astronomers call a planet "validated" below 1.5%, but the tool's authors trust it only for strong signals, and most of ours are faint. Treat every number here as a reason to look, not as a verdict.
 
