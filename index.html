@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Planet hunt · That dot might be a planet</title>
-<meta name="description" content="Three faint signals that could be small planets, around TOI-1438, LHS 1815 and TOI-1812, found independently in NASA's public TESS data by a search that runs on a home PC. Other people reported all three first. Candidates, not confirmed planets.">
+<meta name="description" content="Six faint signals that could be small planets, found in NASA's public TESS data by a search that runs on a home PC. Three were reported by other people first; TOI-876, TOI-4171 and TOI-6640 had not been claimed by anyone. Full list with transit times in candidates.csv.">
 <link rel="canonical" href="https://ennui92.github.io/planet-hunt-site/">
 <meta name="theme-color" content="#16213a">
 <meta property="og:type" content="website">
@@ -18,7 +18,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Next:ital,wght@0,400;0,600;0,800;1,400&display=swap" rel="stylesheet">
 <script type="application/ld+json">
-[{"@context":"https://schema.org","@type":"Report","name":"TOI-1438: an independent detection of the 2.4618-day signal first reported by Doos (2026)","identifier":"https://doi.org/10.5281/zenodo.25283175","datePublished":"2026-12-16","author":{"@type":"Person","name":"Ermis Zacharopoulos","url":"https://ennui92.github.io/ermis-dev/"}},{"@context":"https://schema.org","@type":"Report","name":"LHS 1815: an independent detection of the 2.4734-day signal first reported by Rollo (2026)","identifier":"https://doi.org/10.5281/zenodo.25294943","datePublished":"2026-12-16","author":{"@type":"Person","name":"Ermis Zacharopoulos","url":"https://ennui92.github.io/ermis-dev/"}},{"@context":"https://schema.org","@type":"Report","name":"TOI-1812: an independent detection of the 2.2206-day signal reported by Daniel (2026)","identifier":"https://doi.org/10.5281/zenodo.25298215","datePublished":"2026-12-16","author":{"@type":"Person","name":"Ermis Zacharopoulos","url":"https://ennui92.github.io/ermis-dev/"}}]
+[{"@context": "https://schema.org", "@type": "Report", "name": "TOI-1438: an independent detection of the 2.4618-day signal first reported by Doos (2026)", "identifier": "https://doi.org/10.5281/zenodo.25283175", "datePublished": "2026-12-16", "author": {"@type": "Person", "name": "Ermis Zacharopoulos", "url": "https://ennui92.github.io/ermis-dev/"}}, {"@context": "https://schema.org", "@type": "Report", "name": "LHS 1815: an independent detection of the 2.4734-day signal first reported by Rollo (2026)", "identifier": "https://doi.org/10.5281/zenodo.25294943", "datePublished": "2026-12-16", "author": {"@type": "Person", "name": "Ermis Zacharopoulos", "url": "https://ennui92.github.io/ermis-dev/"}}, {"@context": "https://schema.org", "@type": "Report", "name": "TOI-1812: an independent detection of the 2.2206-day signal reported by Daniel (2026)", "identifier": "https://doi.org/10.5281/zenodo.25298215", "datePublished": "2026-12-16", "author": {"@type": "Person", "name": "Ermis Zacharopoulos", "url": "https://ennui92.github.io/ermis-dev/"}}, {"@context": "https://schema.org", "@type": "Report", "name": "TOI-4171: a planet candidate of 1.8 Earth radii at 1.3118 days", "identifier": "https://doi.org/10.5281/zenodo.25323672", "datePublished": "2026-12-17", "author": {"@type": "Person", "name": "Ermis Zacharopoulos", "url": "https://ennui92.github.io/ermis-dev/"}}, {"@context": "https://schema.org", "@type": "Report", "name": "TOI-6640: a planet candidate of 2.8 Earth radii at 47.514 days", "identifier": "https://zenodo.org/records/25327939", "datePublished": "2026-12-17", "author": {"@type": "Person", "name": "Ermis Zacharopoulos", "url": "https://ennui92.github.io/ermis-dev/"}}]
 </script>
 <style>
 /* Two colours only: the night, and the light of the star (an orange dwarf, drawn a little warmer than it is). */
@@ -169,6 +169,39 @@ footer p{max-width:46rem;margin:0 0 .9rem;font-size:1rem}footer a{color:var(--pa
     </div>
   </section>
 
+  <section class="row" id="toi-4171">
+    <h2>Then a fainter one</h2>
+    <div>
+      <p>TOI-4171 is an orange star about 900 light years away, with one candidate planet already on NASA's list. Every 1.31 days it also gets 0.048% dimmer for about an hour and a half, in every year of data from 2019 to 2024. <b>If that is a planet, it is 1.8 times the size of Earth.</b> I published it on 17 December 2026.</p>
+      <p>Two other searches had brushed past it. Brown set it aside in October as too weak to look at, and it sat in eumemic's raw output with nobody following it up. Neither of those is a claim, and the report credits both. SHERLOCK finds the same 1.31 days. A sharp photo from 2021 shows no second star next to it, and the sums for "it is something else" give 2.5%. TESS looks at it again around July 2027.</p>
+      <p><a href="https://doi.org/10.5281/zenodo.25323672">The report and the data for TOI-4171</a></p>
+    </div>
+  </section>
+
+  <section class="row" id="toi-6640">
+    <h2>Then a long one</h2>
+    <div>
+      <p>TOI-6640 has a dip that comes round only every 47.5 days and lasts five hours. TESS has caught it 19 times since 2019. <b>If that is a planet, it is 2.8 times the size of Earth</b>, far enough from its star to be merely hot rather than scorching. I published it on 17 December 2026.</p>
+      <p>Nobody has ever taken a sharp photo of this star, so the odds rest on the TESS data alone: 1.6% that it is something else. Because the orbit is long, the next test is a telescope on the ground watching one dip from start to finish. The best chances are 29 March 2027 from South Africa and 16 May 2027 from New Zealand, and I have written to observers who might try.</p>
+      <p><a href="https://zenodo.org/records/25327939">The report and the data for TOI-6640</a> (its DOI is still waiting to be registered by Zenodo)</p>
+    </div>
+  </section>
+
+  <section class="row" id="all">
+    <h2>Every candidate so far</h2>
+    <div>
+      <ul>
+        <li><b>TOI-6640</b>, every 47.51 days, 2.8 Earth sizes. First report.</li>
+        <li><b>TOI-4171</b>, every 1.31 days, 1.8 Earth sizes. First report.</li>
+        <li><b>TOI-876</b>, every 2.14 days, 1.1 Earth sizes. First report.</li>
+        <li><b>TOI-1812</b>, every 2.22 days, 1.2 Earth sizes. Found on its own, reported first by Daniel.</li>
+        <li><b>LHS 1815</b>, every 2.47 days, half an Earth size. Found on its own, reported first by Rollo.</li>
+        <li><b>TOI-1438</b>, every 2.46 days, 0.9 Earth sizes. Found on its own, reported first by Doos.</li>
+      </ul>
+      <p>All of them in one table, with the numbers an astronomer needs to point a telescope: <a href="https://github.com/Ennui92/planet-hunt-site/blob/main/candidates.csv">candidates.csv</a>. None of them is a confirmed planet yet.</p>
+    </div>
+  </section>
+
   <section class="row" id="how">
     <h2>How the search works</h2>
     <div>
@@ -187,7 +220,7 @@ footer p{max-width:46rem;margin:0 0 .9rem;font-size:1rem}footer a{color:var(--pa
 </main>
 
 <footer>
-  <p>Reports and data: <a href="https://doi.org/10.5281/zenodo.25283175">TOI-1438</a>, <a href="https://doi.org/10.5281/zenodo.25294943">LHS 1815</a>, <a href="https://doi.org/10.5281/zenodo.25298215">TOI-1812</a> and <a href="https://doi.org/10.5281/zenodo.25312708">TOI-876</a>, free to reuse with credit. If you do this for a living and want to check it, please do.</p>
+  <p>Reports and data: <a href="https://doi.org/10.5281/zenodo.25283175">TOI-1438</a>, <a href="https://doi.org/10.5281/zenodo.25294943">LHS 1815</a>, <a href="https://doi.org/10.5281/zenodo.25298215">TOI-1812</a>, <a href="https://doi.org/10.5281/zenodo.25312708">TOI-876</a>, <a href="https://doi.org/10.5281/zenodo.25323672">TOI-4171</a> and <a href="https://zenodo.org/records/25327939">TOI-6640</a>, free to reuse with credit. All of them in one table: <a href="https://github.com/Ennui92/planet-hunt-site/blob/main/candidates.csv">candidates.csv</a>. If you do this for a living and want to check it, please do.</p>
   <p>Made from public data of NASA's TESS mission, through the Mikulski Archive for Space Telescopes. Claude, an AI model by Anthropic, wrote the search, the analysis and the report. I gave the directions and I am responsible for the result.</p>
   <p><a href="https://ennui92.github.io/ermis-dev/">More things I make</a></p>
 </footer>
