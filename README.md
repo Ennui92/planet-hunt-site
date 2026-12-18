@@ -1,6 +1,6 @@
 # That dot might be a planet
 
-[![A star with a small dot crossing it, and the dip in brightness it causes](assets/og.png)](https://ennui92.github.io/planet-hunt-site/)
+[![A star with a small dot crossing it, and the dip in brightness it causes](assets/hero.png)](https://ennui92.github.io/planet-hunt-site/)
 
 **See it move, with the leaderboard: https://ennui92.github.io/planet-hunt-site/**
 
