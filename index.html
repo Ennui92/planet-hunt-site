@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Planet hunt · That dot might be a planet</title>
-<meta name="description" content="Six faint signals that could be small planets, found in NASA's public TESS data by a search that runs on a home PC. Three were reported by other people first; TOI-876, TOI-4171 and TOI-6640 had not been claimed by anyone. Full list with transit times in candidates.csv.">
+<meta name="description" content="Seven faint signals that could be small planets, found in NASA's public TESS data by a search that runs on a home PC. Three were reported by other people first; TOI-876, TOI-4171, TOI-6640 and TOI-4998 had not been claimed by anyone. Full list with transit times in candidates.csv.">
 <link rel="canonical" href="https://ennui92.github.io/planet-hunt-site/">
 <meta name="theme-color" content="#16213a">
 <meta property="og:type" content="website">
@@ -187,10 +187,21 @@ footer p{max-width:46rem;margin:0 0 .9rem;font-size:1rem}footer a{color:var(--pa
     </div>
   </section>
 
+  <section class="row" id="toi-4998">
+    <h2>Then one that only shows up once a month</h2>
+    <div>
+      <p>The first searches look for dips that repeat every few days. A planet on a longer orbit might pass in front of its star only once in a 27-day stretch of TESS data, so I built a second search that looks for single dips and then joins them up across years. It went through all 5,592 stars that already have a planet or a candidate and found 1,321 lone dips. Almost all of them were spacecraft glitches, known planets or pairs of stars. Three were left, and one survived every test.</p>
+      <p>TOI-4998 is a star a little bigger and hotter than the Sun, about 1,150 light years away. Every 24.5 days it gets 0.17% dimmer for four hours. <b>If that is a planet, it is about 6.5 times the size of Earth</b>, somewhere between Neptune and Saturn. I published it on 18 December 2026.</p>
+      <p>Two other searches had it in their lists without claiming it, and the report credits both. It is the shakiest of the four I found first: the sums for "it is something else" give 9%, mostly because a faint second star hiding right next to it cannot be ruled out. TESS has no plans to look at it again before September 2027, so the next test would be a telescope on the ground.</p>
+      <p><a href="https://doi.org/10.5281/zenodo.25394724">The report and the data for TOI-4998</a></p>
+    </div>
+  </section>
+
   <section class="row" id="all">
     <h2>Every candidate so far</h2>
     <div>
       <ul>
+        <li><b>TOI-4998</b>, every 24.52 days, 6.5 Earth sizes. First report.</li>
         <li><b>TOI-6640</b>, every 47.51 days, 2.8 Earth sizes. First report.</li>
         <li><b>TOI-4171</b>, every 1.31 days, 1.8 Earth sizes. First report.</li>
         <li><b>TOI-876</b>, every 2.14 days, 1.1 Earth sizes. First report.</li>
@@ -220,7 +231,7 @@ footer p{max-width:46rem;margin:0 0 .9rem;font-size:1rem}footer a{color:var(--pa
 </main>
 
 <footer>
-  <p>Reports and data: <a href="https://doi.org/10.5281/zenodo.25283175">TOI-1438</a>, <a href="https://doi.org/10.5281/zenodo.25294943">LHS 1815</a>, <a href="https://doi.org/10.5281/zenodo.25298215">TOI-1812</a>, <a href="https://doi.org/10.5281/zenodo.25312708">TOI-876</a>, <a href="https://doi.org/10.5281/zenodo.25323672">TOI-4171</a> and <a href="https://doi.org/10.5281/zenodo.25327938">TOI-6640</a>, free to reuse with credit. All of them in one table: <a href="https://github.com/Ennui92/planet-hunt-site/blob/main/candidates.csv">candidates.csv</a>. If you do this for a living and want to check it, please do.</p>
+  <p>Reports and data: <a href="https://doi.org/10.5281/zenodo.25283175">TOI-1438</a>, <a href="https://doi.org/10.5281/zenodo.25294943">LHS 1815</a>, <a href="https://doi.org/10.5281/zenodo.25298215">TOI-1812</a>, <a href="https://doi.org/10.5281/zenodo.25312708">TOI-876</a>, <a href="https://doi.org/10.5281/zenodo.25323672">TOI-4171</a>, <a href="https://doi.org/10.5281/zenodo.25327938">TOI-6640</a> and <a href="https://doi.org/10.5281/zenodo.25394724">TOI-4998</a>, free to reuse with credit. All of them in one table: <a href="https://github.com/Ennui92/planet-hunt-site/blob/main/candidates.csv">candidates.csv</a>. If you do this for a living and want to check it, please do.</p>
   <p>Made from public data of NASA's TESS mission, through the Mikulski Archive for Space Telescopes. Claude, an AI model by Anthropic, wrote the search, the analysis and the report. I gave the directions and I am responsible for the result.</p>
   <p><a href="https://ennui92.github.io/ermis-dev/">More things I make</a></p>
 </footer>
