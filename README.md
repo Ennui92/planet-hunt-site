@@ -1,6 +1,6 @@
 # That dot might be a planet
 
-[![A star with a small dot crossing it, and the dip in brightness it causes](assets/hero.png)](https://ennui92.github.io/planet-hunt-site/)
+<a href="https://ennui92.github.io/planet-hunt-site/"><picture><source media="(max-width: 600px)" srcset="assets/hero-phone.png"><img src="assets/hero.png" alt="A star with a small dot crossing it, and the dip in brightness it causes"></picture></a>
 
 **See it move, with the leaderboard: https://ennui92.github.io/planet-hunt-site/**
 
@@ -12,30 +12,49 @@ So far that gave **8 possible planets**. I could not find anyone who had claimed
 
 From the one I would bet on first to the one I would bet on last. The order is my own judgement and it will change when new data comes in.
 
-| | Star | My guess | Size, if it is a planet | Who was first | Next big day |
-|---|---|---|---|---|---|
-| 1 | **TOI-1438** | Best bet | A bit smaller than Earth | Reported first by Anton Doos, 8 days earlier | **11 May 2027.** TESS should catch it again. Four visits between May and September. |
-| 2 | **TOI-876** | Best bet | About the size of Earth | Nobody had claimed it | **Around New Year.** NASA's cleaned-up data from November comes out, with about 11 more dips to check. |
-| 3 | **TOI-6640** | Best bet | Almost three Earths wide | Nobody had claimed it | **29 March 2027.** A telescope in South Africa could watch one dip. New Zealand gets a turn on 16 May. |
-| 4 | **LHS 1815** | Decent | About half the width of Earth | Reported first by Jakub Rollo, in October | **No date yet.** TESS has no visit planned up to September 2027. Europe's PLATO telescope, due to launch in 2027, should look this way. |
-| 5 | **TOI-1812** | Decent | A bit bigger than Earth | Reported first by Netanel Daniel, 2 days earlier | **10 May 2027.** TESS starts a new look at this star, and another in late August. |
-| 6 | **TOI-4171** | Decent | Almost two Earths wide | Nobody had claimed it | **Early July 2027.** TESS looks at this star again. The data should be out around September. |
-| 7 | **TOI-4998** | Shaky | Between Neptune and Saturn | Nobody had claimed it | **27 April 2027.** A telescope in Australia could watch one dip. Chile gets a turn on 22 May. |
-| 8 | **TOI-2215** | Shaky | Between two and three Earths wide | Nobody had claimed it | **27 April 2027.** TESS should be watching when a dip is due, at 07:00 UTC. |
+1. **TOI-1438** (best bet)<br>
+   A bit smaller than Earth, if it is a planet. Reported first by Anton Doos, 8 days earlier.<br>
+   Next: **11 May 2027.** TESS should catch it again. Four visits between May and September.
+
+2. **TOI-876** (best bet)<br>
+   About the size of Earth, if it is a planet. Nobody had claimed it.<br>
+   Next: **Around New Year.** NASA's cleaned-up data from November comes out, with about 11 more dips to check.
+
+3. **TOI-6640** (best bet)<br>
+   Almost three Earths wide, if it is a planet. Nobody had claimed it.<br>
+   Next: **29 March 2027.** A telescope in South Africa could watch one dip. New Zealand gets a turn on 16 May.
+
+4. **LHS 1815** (decent)<br>
+   About half the width of Earth, if it is a planet. Reported first by Jakub Rollo, in October.<br>
+   Next: **No date yet.** TESS has no visit planned up to September 2027. Europe's PLATO telescope, due to launch in 2027, should look this way.
+
+5. **TOI-1812** (decent)<br>
+   A bit bigger than Earth, if it is a planet. Reported first by Netanel Daniel, 2 days earlier.<br>
+   Next: **10 May 2027.** TESS starts a new look at this star, and another in late August.
+
+6. **TOI-4171** (decent)<br>
+   Almost two Earths wide, if it is a planet. Nobody had claimed it.<br>
+   Next: **Early July 2027.** TESS looks at this star again. The data should be out around September.
+
+7. **TOI-4998** (shaky)<br>
+   Between Neptune and Saturn, if it is a planet. Nobody had claimed it.<br>
+   Next: **27 April 2027.** A telescope in Australia could watch one dip. Chile gets a turn on 22 May.
+
+8. **TOI-2215** (shaky)<br>
+   Between two and three Earths wide, if it is a planet. Nobody had claimed it.<br>
+   Next: **27 April 2027.** TESS should be watching when a dip is due, at 07:00 UTC.
 
 ## The days that matter
 
-| When | Star | What kind | What happens |
-|---|---|---|---|
-| Around New Year | TOI-876 | New data | NASA releases the cleaned-up November data. The first real test on this list. |
-| Mid February | TOI-7060 | Space telescope | TESS looks at a ninth signal. It is not on the leaderboard because one check failed. What should happen is already written down. |
-| 29 March | TOI-6640 | Ground telescope | One dip, visible from South Africa. |
-| 27 April | TOI-2215 and TOI-4998 | Space and ground | TESS should see a dip of the first at 07:00 UTC. Australia can watch a dip of the second at 17:48 UTC. |
-| From 10 May | TOI-1438 and TOI-1812 | Space telescope | TESS returns to both stars. The first dip of TOI-1438 is due on 11 May at 18:36 UTC. |
-| 16 May | TOI-6640 | Ground telescope | Another dip, this time visible from New Zealand. |
-| 22 May | TOI-4998 | Ground telescope | A whole dip, visible from Chile. |
-| Early July | TOI-4171 | Space telescope | TESS looks again. The May data on TOI-1438 and TOI-1812 should come out around the same time. |
-| September | TOI-4171 | New data | The July data should come out. |
+- **Around New Year: TOI-876** (new data). NASA releases the cleaned-up November data. The first real test on this list.
+- **Mid February: TOI-7060** (space telescope). TESS looks at a ninth signal. It is not on the leaderboard because one check failed. What should happen is already written down.
+- **29 March: TOI-6640** (ground telescope). One dip, visible from South Africa.
+- **27 April: TOI-2215 and TOI-4998** (space and ground). TESS should see a dip of the first at 07:00 UTC. Australia can watch a dip of the second at 17:48 UTC.
+- **From 10 May: TOI-1438 and TOI-1812** (space telescope). TESS returns to both stars. The first dip of TOI-1438 is due on 11 May at 18:36 UTC.
+- **16 May: TOI-6640** (ground telescope). Another dip, this time visible from New Zealand.
+- **22 May: TOI-4998** (ground telescope). A whole dip, visible from Chile.
+- **Early July: TOI-4171** (space telescope). TESS looks again. The May data on TOI-1438 and TOI-1812 should come out around the same time.
+- **September: TOI-4171** (new data). The July data should come out.
 
 The telescope dates are plans and can move. I will publish the results whether the dips show up or not.
 

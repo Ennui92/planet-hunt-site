@@ -41,7 +41,7 @@ h1{margin:clamp(.6rem,2vw,1.4rem) clamp(1.1rem,4vw,3.5rem) 0;font-weight:800;fon
 .facts div{padding:.5rem 0;border-bottom:1px solid var(--night-2)}
 .facts div:first-child{padding-top:0}.facts div:last-child{border:0}
 .facts dt{color:var(--pale-2);font-size:1rem;line-height:1.35}.facts dd{margin:0;font-weight:600;font-size:1.25rem;line-height:1.3}
-svg{display:block;width:100%;touch-action:pan-y;cursor:ew-resize;font-family:inherit}
+svg{display:block;width:100%;touch-action:pan-y pinch-zoom;cursor:ew-resize;font-family:inherit}
 .cap{margin:0;padding:.4rem clamp(1.1rem,4vw,3.5rem) 1.8rem;color:var(--pale-2);font-size:1rem}
 .facts dd{font-size:1.9rem;line-height:1.15}
 .btn.line{background:none;color:var(--pale);box-shadow:inset 0 0 0 2px var(--star)}
@@ -98,21 +98,40 @@ footer{background:var(--night);color:var(--pale-2);border-top:1px solid var(--ni
   .stage{display:flex;flex-direction:column}.facts{order:3;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0 1.2rem;padding-top:.4rem;padding-bottom:1.8rem}.facts div{border:0;display:flex;flex-direction:column;justify-content:space-between}.facts div:first-child{padding-top:.5rem}
   .cap{padding-bottom:.6rem}.start,.two{grid-template-columns:minmax(0,1fr)}.cal{grid-template-columns:repeat(2,minmax(0,1fr))}
 }
+.tog,.swipe{display:none}
 @media (max-width:44rem){
-  .three{grid-template-columns:minmax(0,1fr);gap:1.8rem}.three li{display:grid;grid-template-columns:6.5rem 1fr;gap:0 1.1rem;align-items:center}
-  .cand{grid-template-columns:2.6rem minmax(0,1fr)}.cand>*{grid-column:2;grid-row:auto}.cand>.rank{grid-column:1;grid-row:1}.cand>.who{grid-row:1;display:flex;flex-wrap:wrap;gap:.2rem .7rem;align-items:center}.cand .tag{margin-top:0}
-  .size{display:flex;align-items:center;gap:.8rem}.balls{margin:0}
-  .cal{gap:1.5rem 1.2rem}summary{grid-template-columns:1.6rem 1fr}.sm{grid-column:2}.story{padding-left:0}
+  html{font-size:112.5%}body{font-size:1.0625rem;line-height:1.5}
+  .top{padding-top:.8rem;padding-bottom:.4rem}.since{display:none}
+  h1{font-size:clamp(2.5rem,12.2vw,4rem)}.lede p{margin-bottom:.9rem}.lede{padding-top:.9rem;padding-bottom:.6rem}
+  .btn{padding:.8rem 1.2rem}.facts dd{font-size:1.7rem}.facts dt{line-height:1.25}
+  .wrap{padding-top:2.3rem;padding-bottom:2.3rem}.sub{margin-bottom:1.3rem}
+  .three{grid-template-columns:minmax(0,1fr);gap:1.3rem}.three li{display:grid;grid-template-columns:7.5rem 1fr;gap:0 1rem;align-items:start}.three svg{margin:.25rem 0 0}.three p{margin-top:.15rem;font-size:1rem;line-height:1.42}h3{font-size:1.25rem}
+  .cand{grid-template-columns:2.1rem minmax(0,1fr) auto;gap:.15rem .7rem;padding:.8rem 0;align-items:center;position:relative}
+  .cand>*{grid-column:2/4;grid-row:auto}.cand>.rank{grid-column:1;grid-row:1/3;font-size:2.1rem;align-self:start;padding-top:.1rem}
+  .cand>.who{grid-column:2;grid-row:1;display:flex;flex-wrap:wrap;gap:.15rem .6rem;align-items:center}.cand .tag{margin:0;padding:0 .45rem}
+  .cand>.size{grid-column:2/4;grid-row:2;display:flex;align-items:center;gap:.7rem}.balls{margin:0;min-height:0}
+  .cand>.next{grid-row:3}.cand>.why{grid-row:4}.cand>.more{grid-row:5;justify-self:start;padding:.55rem 0}
+  .next b{font-size:1rem}.next b::before{content:"Next big day: ";font-weight:400}
+  .js .cand:not(.open)>.why,.js .cand:not(.open)>.more,.js .cand:not(.open)>.next p{display:none}
+  .js .tog{display:grid;place-items:center;grid-column:3;grid-row:1;width:2.75rem;height:2.75rem;margin:-.5rem -.6rem -.5rem 0;background:none;border:0;color:inherit;font-family:inherit;font-weight:800;font-size:1.7rem;line-height:1;cursor:pointer}
+  .js .tog::after{content:"";position:absolute;inset:0}.open>.tog::after{bottom:auto;height:5rem}.open>.more{position:relative;z-index:1}
+  .cal{grid-template-columns:minmax(0,1fr);gap:0;border-top:2px solid var(--ink)}
+  .cal li{display:grid;grid-template-columns:6.6rem minmax(0,1fr);gap:0 .9rem;border-top:0;border-bottom:1px solid var(--rule);padding:.75rem 0}.when{font-size:1.08rem;grid-row:1/4}.cal .kind{order:2;margin:0;font-size:1rem}.cal b{order:1}.cal p{order:3;margin:.1rem 0 0}.cal li>*{grid-column:2}.cal .when{grid-column:1}
+  .turn{height:7rem}
+  .swipe{display:block;color:var(--pale-2);font-size:1rem;margin:0 0 .4rem}
+  table{min-width:50rem}th:first-child{position:sticky;left:0;background:var(--night);padding-right:.9rem;box-shadow:1px 0 0 var(--rule)}
+  summary{grid-template-columns:1.6rem 1fr;padding:.85rem 0}.sm{grid-column:2}.story{padding-left:0}
+  .sci section{margin-top:2.6rem}svg.small text{font-size:21px}
 }
-@media (max-width:30rem){.cal{grid-template-columns:minmax(0,1fr)}}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style>
 <script defer src="https://ermis-tally.zach-ermis.workers.dev/t.js"></script>
 </head>
 <body>
+<script>document.documentElement.className='js'</script>
 
 <div class="sky">
-  <div class="top"><a href="https://ennui92.github.io/ermis-dev/">Ermis Zacharopoulos</a><span>Planet hunt, since December 2026</span></div>
+  <div class="top"><a href="https://ennui92.github.io/ermis-dev/">Ermis Zacharopoulos</a><span>Planet hunt<span class="since">, since December 2026</span></span></div>
   <h1>That dot might be a planet.</h1>
   <div class="stage">
     <div class="lede">
@@ -147,6 +166,7 @@ footer{background:var(--night);color:var(--pale-2);border-top:1px solid var(--ni
       <li class="cand good">
         <span class="rank">1</span>
         <div class="who"><h3>TOI-1438</h3><p class="tag">Best bet</p></div>
+        <button class="tog" type="button" aria-expanded="false" aria-label="More about TOI-1438">+</button>
         <div class="size"><span class="balls" aria-hidden="true"><i class="earth"></i><i class="it" style="width:11px;height:11px"></i></span><span>A bit smaller than Earth</span></div>
         <div class="why"><p>It stands well clear of the noise, a second program agrees, and someone else found it on their own.</p><p class="by">Reported first by Anton Doos, 8 days earlier.</p></div>
         <div class="next"><b>11 May 2027</b><p>TESS should catch it again. Four visits between May and September.</p><p class="dip" data-first="2026-12-19T23:47Z" data-period="2.461784"></p></div>
@@ -155,6 +175,7 @@ footer{background:var(--night);color:var(--pale-2);border-top:1px solid var(--ni
       <li class="cand good">
         <span class="rank">2</span>
         <div class="who"><h3>TOI-876</h3><p class="tag">Best bet</p></div>
+        <button class="tog" type="button" aria-expanded="false" aria-label="More about TOI-876">+</button>
         <div class="size"><span class="balls" aria-hidden="true"><i class="earth"></i><i class="it" style="width:13px;height:13px"></i></span><span>About the size of Earth</span></div>
         <div class="why"><p>The lowest chance of being something else. But the newest look came out weak, so it could still fall.</p><p class="by mine">Nobody had claimed it before me.</p></div>
         <div class="next"><b>Around New Year</b><p>NASA's cleaned-up data from November comes out, with about 11 more dips to check.</p><p class="dip" data-first="2026-12-19T21:21Z" data-period="2.142798"></p></div>
@@ -163,6 +184,7 @@ footer{background:var(--night);color:var(--pale-2);border-top:1px solid var(--ni
       <li class="cand good">
         <span class="rank">3</span>
         <div class="who"><h3>TOI-6640</h3><p class="tag">Best bet</p></div>
+        <button class="tog" type="button" aria-expanded="false" aria-label="More about TOI-6640">+</button>
         <div class="size"><span class="balls" aria-hidden="true"><i class="earth"></i><i class="it" style="width:34px;height:34px"></i></span><span>Almost three Earths wide</span></div>
         <div class="why"><p>The strongest dip of these three. But the second program is not so sure, and nobody has a sharp photo of the star.</p><p class="by mine">Nobody had claimed it before me.</p></div>
         <div class="next"><b>29 March 2027</b><p>A telescope in South Africa could watch one dip. New Zealand gets a turn on 16 May.</p><p class="dip" data-first="2026-12-24T19:35Z" data-period="47.514397"></p></div>
@@ -171,6 +193,7 @@ footer{background:var(--night);color:var(--pale-2);border-top:1px solid var(--ni
       <li class="cand mid">
         <span class="rank">4</span>
         <div class="who"><h3>LHS 1815</h3><p class="tag">Decent</p></div>
+        <button class="tog" type="button" aria-expanded="false" aria-label="More about LHS 1815">+</button>
         <div class="size"><span class="balls" aria-hidden="true"><i class="earth"></i><i class="it" style="width:6px;height:6px"></i></span><span>About half the width of Earth</span></div>
         <div class="why"><p>Several separate searches found it. It is also the faintest dip on the list.</p><p class="by">Reported first by Jakub Rollo, in October.</p></div>
         <div class="next"><b>No date yet</b><p>TESS has no visit planned up to September 2027. Europe's PLATO telescope, due to launch in 2027, should look this way.</p><p class="dip" data-first="2026-12-20T18:00Z" data-period="2.473408"></p></div>
@@ -179,6 +202,7 @@ footer{background:var(--night);color:var(--pale-2);border-top:1px solid var(--ni
       <li class="cand mid">
         <span class="rank">5</span>
         <div class="who"><h3>TOI-1812</h3><p class="tag">Decent</p></div>
+        <button class="tog" type="button" aria-expanded="false" aria-label="More about TOI-1812">+</button>
         <div class="size"><span class="balls" aria-hidden="true"><i class="earth"></i><i class="it" style="width:14px;height:14px"></i></span><span>A bit bigger than Earth</span></div>
         <div class="why"><p>The second program agrees, but only just.</p><p class="by">Reported first by Netanel Daniel, 2 days earlier.</p></div>
         <div class="next"><b>10 May 2027</b><p>TESS starts a new look at this star, and another in late August.</p><p class="dip" data-first="2026-12-19T09:46Z" data-period="2.220575"></p></div>
@@ -187,6 +211,7 @@ footer{background:var(--night);color:var(--pale-2);border-top:1px solid var(--ni
       <li class="cand mid">
         <span class="rank">6</span>
         <div class="who"><h3>TOI-4171</h3><p class="tag">Decent</p></div>
+        <button class="tog" type="button" aria-expanded="false" aria-label="More about TOI-4171">+</button>
         <div class="size"><span class="balls" aria-hidden="true"><i class="earth"></i><i class="it" style="width:22px;height:22px"></i></span><span>Almost two Earths wide</span></div>
         <div class="why"><p>It shows up every year, with a bit more doubt about what causes it.</p><p class="by mine">Nobody had claimed it before me.</p></div>
         <div class="next"><b>Early July 2027</b><p>TESS looks at this star again. The data should be out around September.</p><p class="dip" data-first="2026-12-18T23:39Z" data-period="1.311817"></p></div>
@@ -195,6 +220,7 @@ footer{background:var(--night);color:var(--pale-2);border-top:1px solid var(--ni
       <li class="cand low">
         <span class="rank">7</span>
         <div class="who"><h3>TOI-4998</h3><p class="tag">Shaky</p></div>
+        <button class="tog" type="button" aria-expanded="false" aria-label="More about TOI-4998">+</button>
         <div class="size"><span class="balls" aria-hidden="true"><i class="earth"></i><i class="it" style="width:78px;height:78px"></i></span><span>Between Neptune and Saturn</span></div>
         <div class="why"><p>The dip is clearly there. The doubt is whether a hidden second star makes it.</p><p class="by mine">Nobody had claimed it before me.</p></div>
         <div class="next"><b>27 April 2027</b><p>A telescope in Australia could watch one dip. Chile gets a turn on 22 May.</p><p class="dip" data-first="2026-12-26T02:48Z" data-period="24.524785"></p></div>
@@ -203,6 +229,7 @@ footer{background:var(--night);color:var(--pale-2);border-top:1px solid var(--ni
       <li class="cand low">
         <span class="rank">8</span>
         <div class="who"><h3>TOI-2215</h3><p class="tag">Shaky</p></div>
+        <button class="tog" type="button" aria-expanded="false" aria-label="More about TOI-2215">+</button>
         <div class="size"><span class="balls" aria-hidden="true"><i class="earth"></i><i class="it" style="width:32px;height:32px"></i></span><span>Between two and three Earths wide</span></div>
         <div class="why"><p>The noisiest one. The second program finds it in one version of the data and not in the other.</p><p class="by mine">Nobody had claimed it before me.</p></div>
         <div class="next"><b>27 April 2027</b><p>TESS should be watching when a dip is due, at 07:00 UTC.</p><p class="dip" data-first="2026-12-20T02:03Z" data-period="14.245140"></p></div>
@@ -244,6 +271,7 @@ footer{background:var(--night);color:var(--pale-2);border-top:1px solid var(--ni
   <p class="sub">That was the simple version. From here on it is for people who want to check the work: the numbers, the tests, what could still be wrong, and the files.</p>
 
   <section id="all" style="margin-top:0">
+    <p class="swipe">Swipe the table sideways for the rest.</p>
     <div class="tbl" tabindex="0" role="region" aria-label="Table of all candidates">
     <table>
       <thead><tr><th scope="col">Star</th><th scope="col">Period (days)</th><th scope="col">Dip depth</th><th scope="col">Size in Earths</th><th scope="col">Signal strength</th><th scope="col">Best that luck managed</th><th scope="col">SHERLOCK light curves that agree</th><th scope="col">Chance it is something else</th><th scope="col">Zenodo</th></tr></thead>
@@ -387,7 +415,7 @@ footer{background:var(--night);color:var(--pale-2);border-top:1px solid var(--ni
     el('line',{x1:0,x2:W,y1:base,y2:base,stroke:'#2c3b5f','stroke-width':1.5});
     el('line',{x1:0,x2:W,y1:Y(-100),y2:Y(-100),stroke:'#2c3b5f','stroke-width':1.5});
     var pad=wide?56:18;
-    function lab(x,y,t,a){var e=el('text',{x:x,y:y,fill:'#b9bfd0','font-size':16,'text-anchor':a||'start'});e.textContent=t;return e}
+    function lab(x,y,t,a){var e=el('text',{x:x,y:y,fill:'#b9bfd0','font-size':wide?16:18,'text-anchor':a||'start'});e.textContent=t;return e}
     lab(pad,base-40,'normal brightness');lab(pad,Y(-100)+(wide?46:44),'0.01% dimmer');
     if(wide)lab(W-pad,base-40,'three hours later','end');
     fine.forEach(function(p){if(Math.abs(p[0])<span)el('circle',{cx:X(p[0]),cy:Y(p[1]),r:2.2,fill:'#8d97b3'})});
@@ -435,6 +463,7 @@ footer{background:var(--night);color:var(--pale-2);border-top:1px solid var(--ni
     e.textContent='Next dip: '+d.getUTCDate()+' '+M[d.getUTCMonth()]+', about '+('0'+d.getUTCHours()).slice(-2)+':00 UTC';
   });
   document.querySelectorAll('.cal li').forEach(function(e){if(Date.parse(e.dataset.day)+3*864e5<now)e.className='past'});
+  document.querySelectorAll('.tog').forEach(function(b){b.addEventListener('click',function(){var o=b.parentNode.classList.toggle('open');b.setAttribute('aria-expanded',o);b.textContent=o?'\u2212':'+'})});
   function show(){var d=location.hash.length>1&&document.getElementById(location.hash.slice(1));if(d&&d.tagName==='DETAILS'){d.open=true;d.scrollIntoView()}}
   addEventListener('hashchange',show);show();
   document.querySelectorAll('a[href^="#"]').forEach(function(a){a.addEventListener('click',function(){var d=document.getElementById(a.getAttribute('href').slice(1));if(d&&d.tagName==='DETAILS')d.open=true})});
