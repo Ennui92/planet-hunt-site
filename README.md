@@ -8,7 +8,9 @@ Project page: **https://ennui92.github.io/planet-hunt-site/**
 
 ## Candidates
 
-Machine-readable: [`candidates.csv`](candidates.csv) (one row per signal: TIC number, period, mid-transit time, depth, radius, false-positive probability, who reported it first, report link).
+Machine-readable: [`candidates.csv`](candidates.csv) (one row per signal: TIC number, period, mid-transit time, depth, duration, radius, sky position, false-positive probability, who reported it first, report link).
+
+What to watch next: [`next_passes.csv`](next_passes.csv) lists every predicted pass of these seven signals to the end of 2028, soonest first: start, middle and end in UTC, duration, timing error, depth, and where the star is. Only TOI-4998 and TOI-6640 have dips deep enough (0.17% and 0.14%) for a good ground-based telescope; the others are 0.05% or less and need a telescope in space.
 
 | Star | TIC | Period (d) | Radius (Earth) | False-positive probability | Status | Report |
 |---|---|---|---|---|---|---|
@@ -43,4 +45,4 @@ Made from public data of NASA's TESS mission, through the Mikulski Archive for S
 
 ## This repository
 
-One static page (`index.html`, no build step) and `candidates.csv`. The chart on the page is drawn from the report's own data (`folded.csv`). `index.html#t=0.4` freezes the dot 0.4 hours after mid-crossing, which is how `assets/og.png` was made.
+One static page (`index.html`, no build step), `candidates.csv` and `next_passes.csv`. The chart on the page is drawn from the report's own data (`folded.csv`). `index.html#t=0.4` freezes the dot 0.4 hours after mid-crossing, which is how `assets/og.png` was made.
