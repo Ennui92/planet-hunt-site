@@ -12,7 +12,7 @@ Machine-readable: [`candidates.csv`](candidates.csv) (one row per signal: TIC nu
 
 | Star | TIC | Period (d) | Radius (Earth) | False-positive probability | Status | Report |
 |---|---|---|---|---|---|---|
-| TOI-6640 | 167654347 | 47.51440 | 2.8 | 1.6% (no high-resolution image exists) | first report | [zenodo.org/records/25327939](https://zenodo.org/records/25327939) |
+| TOI-6640 | 167654347 | 47.51440 | 2.8 | 1.6% (no high-resolution image exists) | first report | [doi:10.5281/zenodo.25327938](https://doi.org/10.5281/zenodo.25327938) |
 | TOI-4171 | 362223355 | 1.311817 | 1.8 | 2.5% with a speckle image | first report | [doi:10.5281/zenodo.25323672](https://doi.org/10.5281/zenodo.25323672) |
 | TOI-876 | 32497972 | 2.142798 | 1.1 | 0.4% with a speckle image | first report | [doi:10.5281/zenodo.25312708](https://doi.org/10.5281/zenodo.25312708) |
 | TOI-1812 | 207425167 | 2.220575 | 1.2 | 1.4% with a speckle image | independent detection, first reported by Daniel (2026) | [doi:10.5281/zenodo.25298215](https://doi.org/10.5281/zenodo.25298215) |
