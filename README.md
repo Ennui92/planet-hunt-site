@@ -1,12 +1,55 @@
-# Planet hunt: transit candidates found in public NASA TESS data
+# That dot might be a planet
 
-I search NASA's public TESS light curves for planets nobody has reported. I am not a professional astronomer. Claude, an AI model by Anthropic, wrote the search program, the analysis and the reports; I gave the directions and I am responsible for the result.
+[![A star with a small dot crossing it, and the dip in brightness it causes](assets/og.png)](https://ennui92.github.io/planet-hunt-site/)
 
-Every candidate below has a report on Zenodo with its data, every check it went through, what could still be wrong with it, and predicted transit times. None of them is a confirmed planet. They are signals that passed our tests and are worth a telescope's time.
+**See it move, with the leaderboard: https://ennui92.github.io/planet-hunt-site/**
 
-Project page: **https://ennui92.github.io/planet-hunt-site/**
+When a planet passes in front of its star, the star gets a tiny bit dimmer. I look for those dips in NASA's public data, with a PC at home and an AI. I am not an astronomer.
 
-## Candidates
+So far that gave **8 possible planets**. I could not find anyone who had claimed five of them before. **None is confirmed.**
+
+## The leaderboard
+
+From the one I would bet on first to the one I would bet on last. The order is my own judgement and it will change when new data comes in.
+
+| | Star | My guess | Size, if it is a planet | Who was first | Next big day |
+|---|---|---|---|---|---|
+| 1 | **TOI-1438** | Best bet | A bit smaller than Earth | Reported first by Anton Doos, 8 days earlier | **11 May 2027.** TESS should catch it again. Four visits between May and September. |
+| 2 | **TOI-876** | Best bet | About the size of Earth | Nobody had claimed it | **Around New Year.** NASA's cleaned-up data from November comes out, with about 11 more dips to check. |
+| 3 | **TOI-6640** | Best bet | Almost three Earths wide | Nobody had claimed it | **29 March 2027.** A telescope in South Africa could watch one dip. New Zealand gets a turn on 16 May. |
+| 4 | **LHS 1815** | Decent | About half the width of Earth | Reported first by Jakub Rollo, in October | **No date yet.** TESS has no visit planned up to September 2027. Europe's PLATO telescope, due to launch in 2027, should look this way. |
+| 5 | **TOI-1812** | Decent | A bit bigger than Earth | Reported first by Netanel Daniel, 2 days earlier | **10 May 2027.** TESS starts a new look at this star, and another in late August. |
+| 6 | **TOI-4171** | Decent | Almost two Earths wide | Nobody had claimed it | **Early July 2027.** TESS looks at this star again. The data should be out around September. |
+| 7 | **TOI-4998** | Shaky | Between Neptune and Saturn | Nobody had claimed it | **27 April 2027.** A telescope in Australia could watch one dip. Chile gets a turn on 22 May. |
+| 8 | **TOI-2215** | Shaky | Between two and three Earths wide | Nobody had claimed it | **27 April 2027.** TESS should be watching when a dip is due, at 07:00 UTC. |
+
+## The days that matter
+
+| When | Star | What kind | What happens |
+|---|---|---|---|
+| Around New Year | TOI-876 | New data | NASA releases the cleaned-up November data. The first real test on this list. |
+| Mid February | TOI-7060 | Space telescope | TESS looks at a ninth signal. It is not on the leaderboard because one check failed. What should happen is already written down. |
+| 29 March | TOI-6640 | Ground telescope | One dip, visible from South Africa. |
+| 27 April | TOI-2215 and TOI-4998 | Space and ground | TESS should see a dip of the first at 07:00 UTC. Australia can watch a dip of the second at 17:48 UTC. |
+| From 10 May | TOI-1438 and TOI-1812 | Space telescope | TESS returns to both stars. The first dip of TOI-1438 is due on 11 May at 18:36 UTC. |
+| 16 May | TOI-6640 | Ground telescope | Another dip, this time visible from New Zealand. |
+| 22 May | TOI-4998 | Ground telescope | A whole dip, visible from Chile. |
+| Early July | TOI-4171 | Space telescope | TESS looks again. The May data on TOI-1438 and TOI-1812 should come out around the same time. |
+| September | TOI-4171 | New data | The July data should come out. |
+
+The telescope dates are plans and can move. I will publish the results whether the dips show up or not.
+
+---
+
+# The science
+
+From here on it is for people who want to check the work.
+
+Claude, an AI model by Anthropic, wrote the search program, the analysis and the reports; I gave the directions and I am responsible for the result. Every candidate has a report on Zenodo with its data, every check it went through, what could still be wrong with it, and predicted transit times. They are signals worth a telescope's time, not confirmed planets.
+
+For the next TESS visits, the [predictions and the pass/fail rules](https://doi.org/10.5281/zenodo.25397828) were published before the data.
+
+## All the numbers
 
 Machine-readable: [`candidates.csv`](candidates.csv) (one row per signal: TIC number, period, mid-transit time, depth, duration, radius, sky position, false-positive probability, who reported it first, report link).
 
