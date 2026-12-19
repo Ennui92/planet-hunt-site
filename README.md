@@ -6,7 +6,7 @@
 
 When a planet passes in front of its star, the star gets a tiny bit dimmer. I look for those dips in NASA's public data, with a PC at home and an AI. I am not an astronomer.
 
-So far that gave **8 possible planets**. I could not find anyone who had claimed five of them before. **None is confirmed.**
+So far that gave **9 possible planets**. I could not find anyone who had claimed six of them before. **None is confirmed.**
 
 ## The leaderboard
 
@@ -36,21 +36,25 @@ From the one I would bet on first to the one I would bet on last. The order is m
    Almost two Earths wide, if it is a planet. Nobody had claimed it.<br>
    Next: **Early July 2027.** TESS looks at this star again. The data should be out around September.
 
-7. **TOI-4998** (shaky)<br>
+7. **TOI-7333** (shaky)<br>
+   Almost two Earths wide, if it is a planet. Nobody had claimed it. A coin flip: every second dip looks deeper than the ones between.<br>
+   Next: **May 2027.** TESS comes back to this star, with about 11 more dips to check by September.
+
+8. **TOI-4998** (shaky)<br>
    Between Neptune and Saturn, if it is a planet. Nobody had claimed it.<br>
    Next: **27 April 2027.** A telescope in Australia could watch one dip. Chile gets a turn on 22 May.
 
-8. **TOI-2215** (shaky)<br>
+9. **TOI-2215** (shaky)<br>
    Between two and three Earths wide, if it is a planet. Nobody had claimed it.<br>
    Next: **27 April 2027.** TESS should be watching when a dip is due, at 07:00 UTC.
 
 ## The days that matter
 
 - **Around New Year: TOI-876** (new data). NASA releases the cleaned-up November data. The first real test on this list.
-- **Mid February: TOI-7060** (space telescope). TESS looks at a ninth signal. It is not on the leaderboard because one check failed. What should happen is already written down.
+- **Mid February: TOI-7060** (space telescope). TESS looks at one more signal. It is not on the leaderboard because one check failed. What should happen is already written down.
 - **29 March: TOI-6640** (ground telescope). One dip, visible from South Africa.
 - **27 April: TOI-2215 and TOI-4998** (space and ground). TESS should see a dip of the first at 07:00 UTC. Australia can watch a dip of the second at 17:48 UTC.
-- **From 10 May: TOI-1438 and TOI-1812** (space telescope). TESS returns to both stars. The first dip of TOI-1438 is due on 11 May at 18:36 UTC.
+- **From 10 May: TOI-1438, TOI-1812 and TOI-7333** (space telescope). TESS returns to these stars. The first dip of TOI-1438 is due on 11 May at 18:36 UTC.
 - **16 May: TOI-6640** (ground telescope). Another dip, this time visible from New Zealand.
 - **22 May: TOI-4998** (ground telescope). A whole dip, visible from Chile.
 - **Early July: TOI-4171** (space telescope). TESS looks again. The May data on TOI-1438 and TOI-1812 should come out around the same time.
@@ -72,10 +76,11 @@ For the next TESS visits, the [predictions and the pass/fail rules](https://doi.
 
 Machine-readable: [`candidates.csv`](candidates.csv) (one row per signal: TIC number, period, mid-transit time, depth, duration, radius, sky position, false-positive probability, who reported it first, report link).
 
-What to watch next: [`next_passes.csv`](next_passes.csv) lists every predicted pass of these eight signals to the end of 2028, soonest first: start, middle and end in UTC, duration, timing error, depth, and where the star is. Only TOI-4998, TOI-6640 and TOI-2215 have dips deep enough (0.17%, 0.14% and 0.12%) for a good ground-based telescope; the others are 0.05% or less and need a telescope in space.
+What to watch next: [`next_passes.csv`](next_passes.csv) lists every predicted pass of these nine signals to the end of 2028, soonest first: start, middle and end in UTC, duration, timing error, depth, and where the star is. Only TOI-4998, TOI-6640 and TOI-2215 have dips deep enough (0.17%, 0.14% and 0.12%) for a good ground-based telescope; the others are 0.06% or less and need a telescope in space.
 
 | Star | TIC | Period (d) | Radius (Earth) | False-positive probability | Status | Report |
 |---|---|---|---|---|---|---|
+| TOI-7333 | 160585062 | 10.88550 | 1.7 | 1.5% with a speckle image; about 50% that it is a planet, by our own judgement | first report | [doi:10.5281/zenodo.25415557](https://doi.org/10.5281/zenodo.25415557) |
 | TOI-2215 | 425561347 | 14.24514 | 2.6 | 1.7% (no telescope image used); about 1 in 250 that it is noise | first report | [doi:10.5281/zenodo.25400479](https://doi.org/10.5281/zenodo.25400479) |
 | TOI-4998 | 76228620 | 24.52479 | 6.5 | 9% with a speckle image | first report | [doi:10.5281/zenodo.25394724](https://doi.org/10.5281/zenodo.25394724) |
 | TOI-6640 | 167654347 | 47.51440 | 2.8 | 1.6% (no high-resolution image exists) | first report | [doi:10.5281/zenodo.25327938](https://doi.org/10.5281/zenodo.25327938) |
@@ -85,7 +90,7 @@ What to watch next: [`next_passes.csv`](next_passes.csv) lists every predicted p
 | LHS 1815 | 260004324 | 2.473408 | 0.5 | 0.6% with a speckle image | independent detection, first reported by Rollo (2026) | [doi:10.5281/zenodo.25294943](https://doi.org/10.5281/zenodo.25294943) |
 | TOI-1438 | 229650439 | 2.461784 | 0.9 | 1.0% with speckle images | independent detection, first reported by Doos (2026) | [doi:10.5281/zenodo.25283175](https://doi.org/10.5281/zenodo.25283175) |
 
-All eight are extra signals on stars that already have a known planet or candidate. "First report" means that, as far as we could find, nobody had presented the signal as a candidate before. Where another public search had seen the period in its raw or rejected output, the report says so and credits it.
+All nine are extra signals on stars that already have a known planet or candidate. "First report" means that, as far as we could find, nobody had presented the signal as a candidate before. Where another public search had seen the period in its raw or rejected output, the report says so and credits it.
 
 The false-positive probabilities come from TRICERATOPS (Giacalone et al. 2021). Astronomers call a planet "validated" below 1.5%, but the tool's authors trust it only for strong signals, and most of ours are faint. Treat every number here as a reason to look, not as a verdict.
 
