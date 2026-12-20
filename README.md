@@ -4,9 +4,9 @@
 
 **See it move, with the leaderboard: https://ennui92.github.io/planet-hunt-site/**
 
-When a planet passes in front of its star, the star gets a tiny bit dimmer. I look for those dips in NASA's public data, with a PC at home and an AI. I am not an astronomer.
+When a planet passes in front of its star, the star gets a tiny bit dimmer. I look for those dips in NASA's public data, with a PC at home and an AI. I am not an astronomer. I am on a journey fueled by love for space and the curiosity to learn more.
 
-So far that gave **10 possible planets**. I could not find anyone who had claimed seven of them before. **None is confirmed.**
+So far that gave **11 possible planets**. I could not find anyone who had claimed eight of them before. **None is confirmed.**
 
 ## The leaderboard
 
@@ -36,25 +36,31 @@ From the one I would bet on first to the one I would bet on last. The order is m
    Almost two Earths wide, if it is a planet. Nobody had claimed it.<br>
    Next: **Early July 2027.** TESS looks at this star again. The data should be out around September.
 
-7. **TOI-7333** (shaky)<br>
+7. **TOI-4362** (decent)<br>
+   Almost three Earths wide, if it is a planet. Nobody had claimed it. A strong signal, but it could come from two faint stars right next to this one.<br>
+   Next: **8 January 2027.** A big telescope in southern Africa could watch a whole dip. Chile gets a turn on 4 February.
+
+8. **TOI-7333** (shaky)<br>
    Almost two Earths wide, if it is a planet. Nobody had claimed it. A coin flip: every second dip looks deeper than the ones between.<br>
    Next: **May 2027.** TESS comes back to this star, with about 11 more dips to check by September.
 
-8. **TOI-4998** (shaky)<br>
+9. **TOI-4998** (shaky)<br>
    Between Neptune and Saturn, if it is a planet. Nobody had claimed it.<br>
    Next: **27 April 2027.** A telescope in Australia could watch one dip. Chile gets a turn on 22 May.
 
-9. **TOI-2215** (shaky)<br>
-   Between two and three Earths wide, if it is a planet. Nobody had claimed it.<br>
-   Next: **27 April 2027.** TESS should be watching when a dip is due, at 07:00 UTC.
+10. **TOI-2215** (shaky)<br>
+    Between two and three Earths wide, if it is a planet. Nobody had claimed it.<br>
+    Next: **27 April 2027.** TESS should be watching when a dip is due, at 07:00 UTC.
 
-10. **TOI-4166** (shaky)<br>
+11. **TOI-4166** (shaky)<br>
     About one and a half Earths wide, if it is a planet. Nobody had claimed it. The weakest one: I give it about 40%.<br>
     Next: **Early July 2027.** TESS looks at this star again, with about 12 more dips to check. The data should be out around September.
 
 ## The days that matter
 
 - **Around New Year: TOI-876** (new data). NASA releases the cleaned-up November data. The first real test on this list.
+- **8 January: TOI-4362** (ground telescope). A whole dip, visible from southern Africa. Does the bright star fade, or the faint ones next to it?
+- **4 February: TOI-4362** (ground telescope). Another whole dip, this time visible from Chile.
 - **Mid February: TOI-7060** (space telescope). TESS looks at one more signal. It is not on the leaderboard because one check failed. What should happen is already written down.
 - **29 March: TOI-6640** (ground telescope). One dip, visible from South Africa.
 - **27 April: TOI-2215 and TOI-4998** (space and ground). TESS should see a dip of the first at 07:00 UTC. Australia can watch a dip of the second at 17:48 UTC.
@@ -80,10 +86,11 @@ For the next TESS visits, the [predictions and the pass/fail rules](https://doi.
 
 Machine-readable: [`candidates.csv`](candidates.csv) (one row per signal: TIC number, period, mid-transit time, depth, duration, radius, sky position, false-positive probability, who reported it first, report link).
 
-What to watch next: [`next_passes.csv`](next_passes.csv) lists every predicted pass of these ten signals to the end of 2028, soonest first: start, middle and end in UTC, duration, timing error, depth, and where the star is. Only TOI-4998, TOI-6640 and TOI-2215 have dips deep enough (0.17%, 0.14% and 0.12%) for a good ground-based telescope; the others are 0.06% or less and need a telescope in space.
+What to watch next: [`next_passes.csv`](next_passes.csv) lists every predicted pass of these eleven signals to the end of 2028, soonest first: start, middle and end in UTC, duration, timing error, depth, and where the star is. Only TOI-4998, TOI-6640 and TOI-2215 have dips deep enough (0.17%, 0.14% and 0.12%) for a good ground-based telescope; the others are 0.06% or less and need a telescope in space.
 
 | Star | TIC | Period (d) | Radius (Earth) | False-positive probability | Status | Report |
 |---|---|---|---|---|---|---|
+| TOI-4362 | 238164799 | 13.136898 | 2.9 | 0.04% with a speckle image, but a faint pair of stars 4 arcsec away is not ruled out; about 55% that it is a planet, by our own judgement | first report | [doi:10.5281/zenodo.25432227](https://doi.org/10.5281/zenodo.25432227) |
 | TOI-4166 | 389777651 | 2.183188 | 1.6 | 2.5% with a speckle image; about 40% that it is a planet, by our own judgement | first report | [doi:10.5281/zenodo.25422953](https://doi.org/10.5281/zenodo.25422953) |
 | TOI-7333 | 160585062 | 10.88550 | 1.7 | 1.5% with a speckle image; about 50% that it is a planet, by our own judgement | first report | [doi:10.5281/zenodo.25415557](https://doi.org/10.5281/zenodo.25415557) |
 | TOI-2215 | 425561347 | 14.24514 | 2.6 | 1.7% (no telescope image used); about 1 in 250 that it is noise | first report | [doi:10.5281/zenodo.25400479](https://doi.org/10.5281/zenodo.25400479) |
@@ -95,7 +102,7 @@ What to watch next: [`next_passes.csv`](next_passes.csv) lists every predicted p
 | LHS 1815 | 260004324 | 2.473408 | 0.5 | 0.6% with a speckle image | independent detection, first reported by Rollo (2026) | [doi:10.5281/zenodo.25294943](https://doi.org/10.5281/zenodo.25294943) |
 | TOI-1438 | 229650439 | 2.461784 | 0.9 | 1.0% with speckle images | independent detection, first reported by Doos (2026) | [doi:10.5281/zenodo.25283175](https://doi.org/10.5281/zenodo.25283175) |
 
-All ten are extra signals on stars that already have a known planet or candidate. "First report" means that, as far as we could find, nobody had presented the signal as a candidate before. Where another public search had seen the period in its raw or rejected output, the report says so and credits it.
+All eleven are extra signals on stars that already have a known planet or candidate. "First report" means that, as far as we could find, nobody had presented the signal as a candidate before. Where another public search had seen the period in its raw or rejected output, the report says so and credits it.
 
 The false-positive probabilities come from TRICERATOPS (Giacalone et al. 2021). Astronomers call a planet "validated" below 1.5%, but the tool's authors trust it only for strong signals, and most of ours are faint. Treat every number here as a reason to look, not as a verdict.
 
