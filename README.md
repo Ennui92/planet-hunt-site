@@ -1,10 +1,11 @@
-# Additional transit signals in TESS planet-candidate hosts
+# New transit signals in public TESS data
 
-This repository lists eleven additional periodic transit signals found in public TESS photometry of stars that already host a known planet or a planet candidate. **All are planet candidates. None is confirmed or validated.** To our knowledge, eight had not been presented as candidates before; three are independent detections of signals reported first by others, who are credited below.
+This repository lists twelve transit signals found in public TESS photometry. Eleven are additional periodic signals in stars that already host a known planet or a planet candidate. One is a pair of matching single transits with an unknown period. **All are planet candidates. None is confirmed or validated.** To our knowledge, nine had not been presented as candidates before; three are independent detections of signals reported first by others, who are credited below.
 
 Each signal has a report on Zenodo with the light curves, every test applied, the open questions and predicted transit times.
 
-- [`candidates.csv`](candidates.csv): all parameters, one row per signal
+- [`candidates.csv`](candidates.csv): all parameters of the periodic signals, one row per signal
+- [`two_dip_candidates.csv`](two_dip_candidates.csv): candidates with two transits and an unknown period
 - [`next_passes.csv`](next_passes.csv): predicted transits to the end of 2028 (UTC, with timing errors)
 - [Predictions and pass/fail criteria](https://doi.org/10.5281/zenodo.25397828) for upcoming TESS sectors, published before the observations
 - [Project page](https://ennui92.github.io/planet-hunt-site/) for a general audience
@@ -27,6 +28,14 @@ Each signal has a report on Zenodo with the light curves, every test applied, th
 
 S/N is the combined signal-to-noise ratio of our matched-filter search. FPP is the false-positive probability from TRICERATOPS, with a high-resolution image from ExoFOP where one exists. SHERLOCK gives the number of detrended light curves in which that program recovers the period without being told it.
 
+## Candidates with two transits
+
+| Star | Mid-transits (BJD TDB) | Possible periods (d) | Depth (ppm) | Radius (R⊕) | FPP | Main open question | Report |
+|---|---|---|---|---|---|---|---|
+| TIC 20827517 (T = 11.71) | 2459833.8330 ± 0.0024; 2460582.1272 ± 0.0026 | 748.2942/n, n = 1 to 32; shape favours 23 to 90 d | 5000 ± 500 | 5 to 20 | 0.38 to 0.66 | Period unknown; V-shaped transits; no high-resolution image. Gaia DR4 velocities exclude a stellar companion as the transiting body for periods up to about 200 d. | [Zenodo](https://doi.org/10.5281/zenodo.25446293) |
+
+These were found in a search for single transits in 4,390 stars for which Gaia DR4 lists a possible companion from astrometry. Each report lists the transit times for every possible period.
+
 ## Method
 
 1. **Sample.** 5,592 stars with a listed planet or candidate. TESS 2-minute (SPOC) light curves, and full-frame-image light curves (TESS-SPOC, QLP) where no 2-minute data exist.
@@ -39,7 +48,7 @@ The full description is in the [TOI-1438 report](https://doi.org/10.5281/zenodo.
 
 ## Limitations
 
-- All signals have a signal-to-noise ratio below 15, where the authors of TRICERATOPS consider its probabilities less reliable. A low FPP here is not a validation.
+- All periodic signals have a signal-to-noise ratio below 15, where the authors of TRICERATOPS consider its probabilities less reliable. A low FPP here is not a validation.
 - No candidate has ground-based confirmation or a mass measurement.
 - The difference-image test is unreliable for stars brighter than about TESS magnitude 9.5. This is stated in the reports concerned.
 - The search for earlier reports can miss records. Corrections are welcome and are published as new versions.
@@ -54,7 +63,7 @@ Where another public search lists a period in its raw or rejected output without
 
 ## Follow-up
 
-Observations of any predicted transit are useful, including non-detections, and will be credited. Only TOI-4998, TOI-6640 and TOI-2215 have transits deep enough (1.7, 1.4 and 1.2 ppt) for ground-based photometry of the target itself. For TOI-4362, resolved photometry of the neighbour 4.2 arcsec away during a predicted transit would test the main alternative explanation.
+Observations of any predicted transit are useful, including non-detections, and will be credited. TIC 20827517 (5 ppt), TOI-4998, TOI-6640 and TOI-2215 (1.7, 1.4 and 1.2 ppt) have transits deep enough for ground-based photometry of the target itself. For TOI-4362, resolved photometry of the neighbour 4.2 arcsec away during a predicted transit would test the main alternative explanation.
 
 Please open an issue here for questions, corrections or data.
 
