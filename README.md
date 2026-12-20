@@ -1,130 +1,69 @@
-# Looking for a world nobody knows yet
+# Additional transit signals in TESS planet-candidate hosts
 
-<a href="https://ennui92.github.io/planet-hunt-site/"><img src="assets/og.jpg" alt="A star with a small dot crossing it"></a>
+This repository lists eleven additional periodic transit signals found in public TESS photometry of stars that already host a known planet or a planet candidate. **All are planet candidates. None is confirmed or validated.** To our knowledge, eight had not been presented as candidates before; three are independent detections of signals reported first by others, who are credited below.
 
-**See it move, with the leaderboard: https://ennui92.github.io/planet-hunt-site/**
+Each signal has a report on Zenodo with the light curves, every test applied, the open questions and predicted transit times.
 
-I am not an astronomer. I am on a journey fueled by love for space and the curiosity to learn more. So I set up a planet hunt at home: my PC, an AI, and the data NASA shares with everyone.
+- [`candidates.csv`](candidates.csv): all parameters, one row per signal
+- [`next_passes.csv`](next_passes.csv): predicted transits to the end of 2028 (UTC, with timing errors)
+- [Predictions and pass/fail criteria](https://doi.org/10.5281/zenodo.25397828) for upcoming TESS sectors, published before the observations
+- [Project page](https://ennui92.github.io/planet-hunt-site/) for a general audience
 
-When a planet passes in front of its star, the star gets a tiny bit dimmer. Those dips are what I look for.
+## Candidates
 
-So far that gave **11 possible planets**. I could not find anyone who had claimed eight of them before. **None is confirmed.**
+| Star | TIC | Period (d) | Mid-transit (BJD TDB) | Depth (ppm) | Radius (R⊕) | Transits | S/N | FPP | SHERLOCK | Main open question | Report |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| TOI-1438 | 229650439 | 2.461784 ± 0.000008 | 2459673.7053 ± 0.0020 | 100 ± 11 | 0.88 ± 0.06 | 325 | 9.6 | 0.010 | 4/5 | Reported first by Doos (2026). Sub-Earth radius, low S/N. | [Zenodo](https://doi.org/10.5281/zenodo.25283175) |
+| TOI-876 | 32497972 | 2.142798 ± 0.000003 | 2459892.2899 ± 0.0017 | 318 ± 36 | 1.10 ± 0.09 | 86 | 8.8 | 0.0041 | 5/5 | Low S/N. Decision rule for TESS Sector 110 published in advance. | [Zenodo](https://doi.org/10.5281/zenodo.25312708) |
+| TOI-6640 | 167654347 | 47.514397 ± 0.000091 | 2459688.7991 ± 0.0016 | 1384 ± 130 | 2.84 ± 0.25 | 19 | 10.7 | 0.016 | 1/5 | No high-resolution image exists. | [Zenodo](https://doi.org/10.5281/zenodo.25327938) |
+| LHS 1815 | 260004324 | 2.473408 ± 0.000002 | 2459686.1262 ± 0.0009 | 89 ± 10 | 0.48 ± 0.05 | 370 | 8.6 | 0.006 | 4/5 | Reported first by Rollo (2026). The two source-position tests disagree. | [Zenodo](https://doi.org/10.5281/zenodo.25294943) |
+| TOI-1812 | 207425167 | 2.220575 ± 0.000005 | 2459672.9625 ± 0.0010 | 258 ± 30 | 1.18 ± 0.13 | 164 | 8.8 | 0.014 | 3/5 | Reported first by Daniel (2026). FPP at the usual validation limit. | [Zenodo](https://doi.org/10.5281/zenodo.25298215) |
+| TOI-4171 | 362223355 | 1.311817 ± 0.000005 | 2459673.6939 ± 0.0025 | 482 ± 56 | 1.80 ± 0.18 | 308 | 9.1 | 0.025 | 2/5 | FPP above the usual validation limit. | [Zenodo](https://doi.org/10.5281/zenodo.25323672) |
+| TOI-4362 | 238164799 | 13.136898 ± 0.000028 | 2459601.5425 ± 0.0020 | 255 ± 24 | 2.86 ± 0.18 | 18 | 10.9 | 0.0004 | SPOC 4/5, QLP 3/5 | A close pair of stars 4.2 arcsec away is not excluded as the source; the FPP does not capture this. | [Zenodo](https://doi.org/10.5281/zenodo.25432227) |
+| TOI-7333 | 160585062 | 10.885502 ± 0.000036 | 2459676.2286 ± 0.0024 | 575 ± 64 | 1.70 ± 0.19 | 55 | 9.3 | 0.015 | SPOC 4/5, QLP 1/5 | Odd and even depths differ by 2.3 sigma. | [Zenodo](https://doi.org/10.5281/zenodo.25415557) |
+| TOI-4998 | 76228620 | 24.524785 ± 0.000042 | 2459929.1310 ± 0.0016 | 1699 ± 135 | 6.52 ± 0.48 | 8 | 13.3 | 0.09 | 2/5 | High FPP (unresolved companion). The known candidate TOI-4998.01 shows transit-timing variations that this signal alone does not explain. | [Zenodo](https://doi.org/10.5281/zenodo.25394724) |
+| TOI-2215 | 425561347 | 14.245140 ± 0.000021 | 2459770.6403 ± 0.0012 | 1168 ± 115 | 2.63 ± 0.25 | 7 | 10.3 | 0.017 | QLP only | False-alarm probability about 1 in 250. No high-resolution image used. | [Zenodo](https://doi.org/10.5281/zenodo.25400479) |
+| TOI-4166 | 389777651 | 2.183188 ± 0.000012 | 2459582.2610 ± 0.0025 | 264 ± 35 | 1.62 ± 0.15 | 114 | 7.6 | 0.025 | SPOC 3/5, QLP 0/4 | Lowest S/N of the sample. | [Zenodo](https://doi.org/10.5281/zenodo.25422953) |
 
-## The leaderboard
+S/N is the combined signal-to-noise ratio of our matched-filter search. FPP is the false-positive probability from TRICERATOPS, with a high-resolution image from ExoFOP where one exists. SHERLOCK gives the number of detrended light curves in which that program recovers the period without being told it.
 
-From the one I would bet on first to the one I would bet on last. The order is my own judgement and it will change when new data comes in.
+## Method
 
-1. **TOI-1438** (best bet)<br>
-   A bit smaller than Earth, if it is a planet. Reported first by Anton Doos, 8 days earlier.<br>
-   Next: **11 May 2027.** TESS should catch it again. Four visits between May and September.
+1. **Sample.** 5,592 stars with a listed planet or candidate. TESS 2-minute (SPOC) light curves, and full-frame-image light curves (TESS-SPOC, QLP) where no 2-minute data exist.
+2. **Search.** Known transits are removed. Stellar variability is modelled, and a matched filter is run over periods from 0.5 to 100 days. A separate search for single transits covers longer periods.
+3. **Sensitivity.** In a blind test on 100 planet hosts not used in development, the search recovered 86% of injected signals with a signal-to-noise ratio between 7 and 12.
+4. **Vetting.** Time-shuffled copies of each light curve (1,000 or more) for the false-alarm probability; consistency by year and between reductions; odd and even transits; momentum dumps; centroid shift and a difference-image fit to the pixels; nearby variable stars; TRICERATOPS; an independent search with SHERLOCK.
+5. **Earlier reports.** ExoFOP, the NASA Exoplanet Archive, arXiv, Zenodo and public GitHub repositories are searched for each period and its aliases.
 
-2. **TOI-876** (best bet)<br>
-   About the size of Earth, if it is a planet. Nobody had claimed it.<br>
-   Next: **Around New Year.** NASA's cleaned-up data from November comes out, with about 11 more dips to check.
+The full description is in the [TOI-1438 report](https://doi.org/10.5281/zenodo.25283175).
 
-3. **TOI-6640** (best bet)<br>
-   Almost three Earths wide, if it is a planet. Nobody had claimed it.<br>
-   Next: **29 March 2027.** A telescope in South Africa could watch one dip. New Zealand gets a turn on 16 May.
+## Limitations
 
-4. **LHS 1815** (decent)<br>
-   About half the width of Earth, if it is a planet. Reported first by Jakub Rollo, in October.<br>
-   Next: **No date yet.** TESS has no visit planned up to September 2027. Europe's PLATO telescope, due to launch in 2027, should look this way.
+- All signals have a signal-to-noise ratio below 15, where the authors of TRICERATOPS consider its probabilities less reliable. A low FPP here is not a validation.
+- No candidate has ground-based confirmation or a mass measurement.
+- The difference-image test is unreliable for stars brighter than about TESS magnitude 9.5. This is stated in the reports concerned.
+- The search for earlier reports can miss records. Corrections are welcome and are published as new versions.
 
-5. **TOI-1812** (decent)<br>
-   A bit bigger than Earth, if it is a planet. Reported first by Netanel Daniel, 2 days earlier.<br>
-   Next: **10 May 2027.** TESS starts a new look at this star, and another in late August.
+## Earlier reports by others
 
-6. **TOI-4171** (decent)<br>
-   Almost two Earths wide, if it is a planet. Nobody had claimed it.<br>
-   Next: **Early July 2027.** TESS looks at this star again. The data should be out around September.
+- **TOI-1438, 2.4618 d:** Doos (2026), [doi:10.5281/zenodo.24980602](https://doi.org/10.5281/zenodo.24980602)
+- **LHS 1815, 2.4734 d:** Rollo (2026), [doi:10.5281/zenodo.23288559](https://doi.org/10.5281/zenodo.23288559)
+- **TOI-1812, 2.2206 d:** Daniel (2026), [doi:10.5281/zenodo.25210788](https://doi.org/10.5281/zenodo.25210788)
 
-7. **TOI-4362** (decent)<br>
-   Almost three Earths wide, if it is a planet. Nobody had claimed it. A strong signal, but it could come from two faint stars right next to this one.<br>
-   Next: **8 January 2027.** A big telescope in southern Africa could watch a whole dip. Chile gets a turn on 4 February.
+Where another public search lists a period in its raw or rejected output without presenting it as a candidate, the report says so and credits it.
 
-8. **TOI-7333** (shaky)<br>
-   Almost two Earths wide, if it is a planet. Nobody had claimed it. A coin flip: every second dip looks deeper than the ones between.<br>
-   Next: **May 2027.** TESS comes back to this star, with about 11 more dips to check by September.
+## Follow-up
 
-9. **TOI-4998** (shaky)<br>
-   Between Neptune and Saturn, if it is a planet. Nobody had claimed it.<br>
-   Next: **27 April 2027.** A telescope in Australia could watch one dip. Chile gets a turn on 22 May.
+Observations of any predicted transit are useful, including non-detections, and will be credited. Only TOI-4998, TOI-6640 and TOI-2215 have transits deep enough (1.7, 1.4 and 1.2 ppt) for ground-based photometry of the target itself. For TOI-4362, resolved photometry of the neighbour 4.2 arcsec away during a predicted transit would test the main alternative explanation.
 
-10. **TOI-2215** (shaky)<br>
-    Between two and three Earths wide, if it is a planet. Nobody had claimed it.<br>
-    Next: **27 April 2027.** TESS should be watching when a dip is due, at 07:00 UTC.
+Please open an issue here for questions, corrections or data.
 
-11. **TOI-4166** (shaky)<br>
-    About one and a half Earths wide, if it is a planet. Nobody had claimed it. The weakest one: I give it about 40%.<br>
-    Next: **Early July 2027.** TESS looks at this star again, with about 12 more dips to check. The data should be out around September.
+## Author and use of AI
 
-## The days that matter
+Ermis Zacharopoulos, independent researcher. The search software, the analysis and the reports were produced with Claude, an AI model by Anthropic, under the author's direction. The author takes responsibility for the content.
 
-- **Around New Year: TOI-876** (new data). NASA releases the cleaned-up November data. The first real test on this list.
-- **8 January: TOI-4362** (ground telescope). A whole dip, visible from southern Africa. Does the bright star fade, or the faint ones next to it?
-- **4 February: TOI-4362** (ground telescope). Another whole dip, this time visible from Chile.
-- **Mid February: TOI-7060** (space telescope). TESS looks at one more signal. It is not on the leaderboard because one check failed. What should happen is already written down.
-- **29 March: TOI-6640** (ground telescope). One dip, visible from South Africa.
-- **27 April: TOI-2215 and TOI-4998** (space and ground). TESS should see a dip of the first at 07:00 UTC. Australia can watch a dip of the second at 17:48 UTC.
-- **From 10 May: TOI-1438, TOI-1812 and TOI-7333** (space telescope). TESS returns to these stars. The first dip of TOI-1438 is due on 11 May at 18:36 UTC.
-- **16 May: TOI-6640** (ground telescope). Another dip, this time visible from New Zealand.
-- **22 May: TOI-4998** (ground telescope). A whole dip, visible from Chile.
-- **Early July: TOI-4171 and TOI-4166** (space telescope). TESS looks at both again. The May data on TOI-1438 and TOI-1812 should come out around the same time.
-- **September: TOI-4171 and TOI-4166** (new data). The July data should come out.
+## Licence and citation
 
-The telescope dates are plans and can move. I will publish the results whether the dips show up or not.
+Data and reports: CC BY 4.0. Please cite the Zenodo record of the signal concerned.
 
----
-
-# The science
-
-From here on it is for people who want to check the work.
-
-Claude, an AI model by Anthropic, wrote the search program, the analysis and the reports; I gave the directions and I am responsible for the result. Every candidate has a report on Zenodo with its data, every check it went through, what could still be wrong with it, and predicted transit times. They are signals worth a telescope's time, not confirmed planets.
-
-For the next TESS visits, the [predictions and the pass/fail rules](https://doi.org/10.5281/zenodo.25397828) were published before the data.
-
-## All the numbers
-
-Machine-readable: [`candidates.csv`](candidates.csv) (one row per signal: TIC number, period, mid-transit time, depth, duration, radius, sky position, false-positive probability, who reported it first, report link).
-
-What to watch next: [`next_passes.csv`](next_passes.csv) lists every predicted pass of these eleven signals to the end of 2028, soonest first: start, middle and end in UTC, duration, timing error, depth, and where the star is. Only TOI-4998, TOI-6640 and TOI-2215 have dips deep enough (0.17%, 0.14% and 0.12%) for a good ground-based telescope; the others are 0.06% or less and need a telescope in space.
-
-| Star | TIC | Period (d) | Radius (Earth) | False-positive probability | Status | Report |
-|---|---|---|---|---|---|---|
-| TOI-4362 | 238164799 | 13.136898 | 2.9 | 0.04% with a speckle image, but a faint pair of stars 4 arcsec away is not ruled out; about 55% that it is a planet, by our own judgement | first report | [doi:10.5281/zenodo.25432227](https://doi.org/10.5281/zenodo.25432227) |
-| TOI-4166 | 389777651 | 2.183188 | 1.6 | 2.5% with a speckle image; about 40% that it is a planet, by our own judgement | first report | [doi:10.5281/zenodo.25422953](https://doi.org/10.5281/zenodo.25422953) |
-| TOI-7333 | 160585062 | 10.88550 | 1.7 | 1.5% with a speckle image; about 50% that it is a planet, by our own judgement | first report | [doi:10.5281/zenodo.25415557](https://doi.org/10.5281/zenodo.25415557) |
-| TOI-2215 | 425561347 | 14.24514 | 2.6 | 1.7% (no telescope image used); about 1 in 250 that it is noise | first report | [doi:10.5281/zenodo.25400479](https://doi.org/10.5281/zenodo.25400479) |
-| TOI-4998 | 76228620 | 24.52479 | 6.5 | 9% with a speckle image | first report | [doi:10.5281/zenodo.25394724](https://doi.org/10.5281/zenodo.25394724) |
-| TOI-6640 | 167654347 | 47.51440 | 2.8 | 1.6% (no high-resolution image exists) | first report | [doi:10.5281/zenodo.25327938](https://doi.org/10.5281/zenodo.25327938) |
-| TOI-4171 | 362223355 | 1.311817 | 1.8 | 2.5% with a speckle image | first report | [doi:10.5281/zenodo.25323672](https://doi.org/10.5281/zenodo.25323672) |
-| TOI-876 | 32497972 | 2.142798 | 1.1 | 0.4% with a speckle image | first report | [doi:10.5281/zenodo.25312708](https://doi.org/10.5281/zenodo.25312708) |
-| TOI-1812 | 207425167 | 2.220575 | 1.2 | 1.4% with a speckle image | independent detection, first reported by Daniel (2026) | [doi:10.5281/zenodo.25298215](https://doi.org/10.5281/zenodo.25298215) |
-| LHS 1815 | 260004324 | 2.473408 | 0.5 | 0.6% with a speckle image | independent detection, first reported by Rollo (2026) | [doi:10.5281/zenodo.25294943](https://doi.org/10.5281/zenodo.25294943) |
-| TOI-1438 | 229650439 | 2.461784 | 0.9 | 1.0% with speckle images | independent detection, first reported by Doos (2026) | [doi:10.5281/zenodo.25283175](https://doi.org/10.5281/zenodo.25283175) |
-
-All eleven are extra signals on stars that already have a known planet or candidate. "First report" means that, as far as we could find, nobody had presented the signal as a candidate before. Where another public search had seen the period in its raw or rejected output, the report says so and credits it.
-
-The false-positive probabilities come from TRICERATOPS (Giacalone et al. 2021). Astronomers call a planet "validated" below 1.5%, but the tool's authors trust it only for strong signals, and most of ours are faint. Treat every number here as a reason to look, not as a verdict.
-
-## How the search works
-
-1. Download a star's TESS light curves: years of brightness measurements.
-2. Hide the dips of the planets and candidates already known.
-3. Remove the star's own slow changes.
-4. Try every orbit from half a day to 100 days on the graphics card. A separate search looks for single dips and joins them across years, for longer orbits (it found TOI-4998).
-5. Grade what comes out, and compute the odds that each signal is something other than a planet.
-6. Try to break the survivors: shuffled copies of the data, every year separately, separately processed light curves, the spacecraft's thruster firings, odd against even dips, a fit to the raw pixels to see which star dims, nearby variable stars, high-resolution images on ExoFOP, a second search program (SHERLOCK, Pozuelos et al. 2020), and a search of Zenodo, arXiv, GitHub and NASA's lists for anyone who reported it first.
-
-The full method is in the TOI-1438 report.
-
-## Using this
-
-Reports and data are CC BY 4.0. If you observe one of these stars, a dip at the predicted time or a flat line where one should be are both useful, and I will credit you either way. Open an issue here or write to the address in the reports.
-
-Made from public data of NASA's TESS mission, through the Mikulski Archive for Space Telescopes, ExoFOP and the NASA Exoplanet Archive.
-
-## This repository
-
-One static page (`index.html`, no build step), `candidates.csv` and `next_passes.csv`. The chart on the page is drawn from the report's own data (`folded.csv`). `index.html#t=0.4` freezes the dot 0.4 hours after mid-crossing, which is how `assets/og.jpg` was made.
+This work uses public data from the TESS mission, obtained from the Mikulski Archive for Space Telescopes (MAST), and the ExoFOP and NASA Exoplanet Archive services. Software: TRICERATOPS (Giacalone et al. 2021), SHERLOCK (Pozuelos et al. 2020), lightkurve, batman, Astropy, NumPy and SciPy.
