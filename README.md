@@ -1,10 +1,12 @@
-# That dot might be a planet
+# Looking for a world nobody knows yet
 
-<a href="https://ennui92.github.io/planet-hunt-site/"><picture><source media="(max-width: 600px)" srcset="assets/hero-phone.png"><img src="assets/hero.png" alt="A star with a small dot crossing it, and the dip in brightness it causes"></picture></a>
+<a href="https://ennui92.github.io/planet-hunt-site/"><img src="assets/og.jpg" alt="A star with a small dot crossing it"></a>
 
 **See it move, with the leaderboard: https://ennui92.github.io/planet-hunt-site/**
 
-When a planet passes in front of its star, the star gets a tiny bit dimmer. I look for those dips in NASA's public data, with a PC at home and an AI. I am not an astronomer. I am on a journey fueled by love for space and the curiosity to learn more.
+I am not an astronomer. I am on a journey fueled by love for space and the curiosity to learn more. So I set up a planet hunt at home: my PC, an AI, and the data NASA shares with everyone.
+
+When a planet passes in front of its star, the star gets a tiny bit dimmer. Those dips are what I look for.
 
 So far that gave **11 possible planets**. I could not find anyone who had claimed eight of them before. **None is confirmed.**
 
@@ -125,4 +127,4 @@ Made from public data of NASA's TESS mission, through the Mikulski Archive for S
 
 ## This repository
 
-One static page (`index.html`, no build step), `candidates.csv` and `next_passes.csv`. The chart on the page is drawn from the report's own data (`folded.csv`). `index.html#t=0.4` freezes the dot 0.4 hours after mid-crossing, which is how `assets/og.png` was made.
+One static page (`index.html`, no build step), `candidates.csv` and `next_passes.csv`. The chart on the page is drawn from the report's own data (`folded.csv`). `index.html#t=0.4` freezes the dot 0.4 hours after mid-crossing, which is how `assets/og.jpg` was made.
