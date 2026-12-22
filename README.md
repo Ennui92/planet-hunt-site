@@ -1,6 +1,6 @@
 # New transit signals in public TESS data
 
-This repository lists twelve transit signals found in public TESS photometry. Eleven are additional periodic signals in stars that already host a known planet or a planet candidate. One is a pair of matching single transits with an unknown period. **All are planet candidates. None is confirmed or validated.** To our knowledge, nine had not been presented as candidates before; three are independent detections of signals reported first by others, who are credited below.
+This repository lists twelve transit signals found in public TESS photometry. Eleven are additional periodic signals in stars that already host a known planet or a planet candidate. One is a pair of matching single transits with an unknown period. **All are planet candidates. None is confirmed or validated.** To our knowledge, eight had not been presented as candidates before; 4 are independent detections of signals reported first by others, who are credited below.
 
 Each signal has a report on Zenodo with the light curves, every test applied, the open questions and predicted transit times.
 
@@ -32,7 +32,7 @@ S/N is the combined signal-to-noise ratio of our matched-filter search. FPP is t
 
 | Star | Mid-transits (BJD TDB) | Possible periods (d) | Depth (ppm) | Radius (R⊕) | FPP | Main open question | Report |
 |---|---|---|---|---|---|---|---|
-| TIC 20827517 (T = 11.71) | 2459833.8330 ± 0.0024; 2460582.1272 ± 0.0026 | 748.2942/n, n = 1 to 32; shape favours 23 to 90 d | 5000 ± 500 | 5 to 20 | 0.38 to 0.66 | Period unknown; V-shaped transits; no high-resolution image. Gaia DR4 velocities exclude a stellar companion as the transiting body for periods up to about 200 d. | [Zenodo](https://doi.org/10.5281/zenodo.25446293) |
+| TIC 20827517 (T = 11.71) | 2459833.8330 ± 0.0024; 2460582.1272 ± 0.0026 | 748.2942/n, n = 1 to 32; shape favours 23 to 90 d | 5000 ± 500 | 5 to 20 | 0.38 to 0.66 | Reported first by karademir (ExoFOP, 16 Dec 2026). Period unknown; V-shaped transits; no high-resolution image. Gaia DR4 velocities exclude a stellar companion as the transiting body for periods up to about 200 d. | [Zenodo](https://doi.org/10.5281/zenodo.25446293) |
 
 These were found in a search for single transits in 4,390 stars for which Gaia DR4 lists a possible companion from astrometry. Each report lists the transit times for every possible period.
 
@@ -58,6 +58,7 @@ The full description is in the [TOI-1438 report](https://doi.org/10.5281/zenodo.
 - **TOI-1438, 2.4618 d:** Doos (2026), [doi:10.5281/zenodo.24980602](https://doi.org/10.5281/zenodo.24980602)
 - **LHS 1815, 2.4734 d:** Rollo (2026), [doi:10.5281/zenodo.23288559](https://doi.org/10.5281/zenodo.23288559)
 - **TOI-1812, 2.2206 d:** Daniel (2026), [doi:10.5281/zenodo.25210788](https://doi.org/10.5281/zenodo.25210788)
+- **TIC 20827517, two dips 748.295 d apart:** karademir (2026), ExoFOP observing notes of 16 and 18 December 2026, [exofop.ipac.caltech.edu/tess/target.php?id=20827517](https://exofop.ipac.caltech.edu/tess/target.php?id=20827517)
 
 Where another public search lists a period in its raw or rejected output without presenting it as a candidate, the report says so and credits it.
 
@@ -69,7 +70,7 @@ Please open an issue here for questions, corrections or data.
 
 ## Author and use of AI
 
-Ermis Zacharopoulos, independent researcher. The search software, the analysis and the reports were produced with Claude, an AI model by Anthropic, under the author's direction. The author takes responsibility for the content.
+Ermis Zacharopoulos (BSc in Computer Science), independent researcher. The search software, the analysis and the reports were produced with Claude, an AI model by Anthropic, under the author's direction. The author takes responsibility for the content.
 
 ## Licence and citation
 
