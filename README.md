@@ -1,6 +1,6 @@
 # New transit signals in public TESS data
 
-This repository lists twelve transit signals found in public TESS photometry. Eleven are additional periodic signals in stars that already host a known planet or a planet candidate. One is a pair of matching single transits with an unknown period. **All are planet candidates. None is confirmed or validated.** To our knowledge, eight had not been presented as candidates before; 4 are independent detections of signals reported first by others, who are credited below.
+This repository lists 18 transit signals found in public TESS photometry. 17 are additional periodic signals in stars that already host a known planet or a planet candidate. One is a pair of matching single transits with an unknown period. **All are planet candidates. None is confirmed or validated.** To our knowledge, 14 had not been presented as candidates before; 4 are independent detections of signals reported first by others, who are credited below.
 
 Each signal has a report on Zenodo with the light curves, every test applied, the open questions and predicted transit times.
 
@@ -25,6 +25,12 @@ Each signal has a report on Zenodo with the light curves, every test applied, th
 | TOI-4998 | 76228620 | 24.524785 ± 0.000042 | 2459929.1310 ± 0.0016 | 1699 ± 135 | 6.52 ± 0.48 | 8 | 13.3 | 0.09 | 2/5 | High FPP (unresolved companion). The known candidate TOI-4998.01 shows transit-timing variations that this signal alone does not explain. | [Zenodo](https://doi.org/10.5281/zenodo.25394724) |
 | TOI-2215 | 425561347 | 14.245140 ± 0.000021 | 2459770.6403 ± 0.0012 | 1168 ± 115 | 2.63 ± 0.25 | 7 | 10.3 | 0.017 | QLP only | False-alarm probability about 1 in 250. No high-resolution image used. | [Zenodo](https://doi.org/10.5281/zenodo.25400479) |
 | TOI-4166 | 389777651 | 2.183188 ± 0.000012 | 2459582.2610 ± 0.0025 | 264 ± 35 | 1.62 ± 0.15 | 114 | 7.6 | 0.025 | SPOC 3/5, QLP 0/4 | Lowest S/N of the sample. | [Zenodo](https://doi.org/10.5281/zenodo.25422953) |
+| TOI-3268 | 410358456 | 3.641027 ± 0.000010 | 2459754.2555 ± 0.0020 | 708 ± 68 | 3.22 ± 0.29 | 52 | 10.4 | 0.028 | SPOC 4/4 | A bound companion (Gaia resolved pair) 1.4 arcsec away is not excluded as the source; grazing transit. | [Zenodo](https://doi.org/10.5281/zenodo.25606879) |
+| TOI-1708 | 241173474 | 5.570764 ± 0.000117 | 2459400.2255 ± 0.0044 | 417 ± 50 | 2.97 ± 0.23 | 12 | 8.6 | 0.0023 | QLP 4/4 | 12 transits; odd and even depths differ by 2.4 sigma. | [Zenodo](https://doi.org/10.5281/zenodo.25606899) |
+| TOI-5117 | 26469462 | 5.148593 ± 0.000027 | 2459946.9523 ± 0.0029 | 446 ± 44 | 2.64 ± 0.20 | 25 | 10.3 | 0.017 | 0/4 in six runs | Not recovered by SHERLOCK; variable host star. | [Zenodo](https://doi.org/10.5281/zenodo.25607641) |
+| TOI-6484 | 294394558 | 39.945898 ± 0.000145 | 2459626.9340 ± 0.0043 | 2217 ± 228 | 3.69 ± 0.44 | 6 | 9.8 | 0.10 | QLP 1/4 (vote), SPOC 0/4 | Six transits; no high-resolution image exists. | [Zenodo](https://doi.org/10.5281/zenodo.25610409) |
+| HD 101581 | 397362481 | 3.061948 ± 0.000015 | 2460557.2976 ± 0.0021 | 62 ± 7 | 0.55 ± 0.06 | 37 | 8.5 | 0.0021 | SPOC 3/4 | False-alarm probability about 1 in 250; odd and even depths differ by 3.0 sigma. TESS Sectors 111-114 will test it. | [Zenodo](https://doi.org/10.5281/zenodo.25607175) |
+| TOI-458 | 64071894 | 2.785272 ± 0.000004 | 2459863.4868 ± 0.0018 | 193 ± 24 | 1.16 ± 0.13 | 57 | 8.8 | 0.018 | SPOC 0/4 | Not recovered by SHERLOCK; false-alarm probability about 1 in 250; a neighbour 7.7 arcsec away fits the pixels as well. | [Zenodo](https://doi.org/10.5281/zenodo.25611019) |
 
 S/N is the combined signal-to-noise ratio of our matched-filter search. FPP is the false-positive probability from TRICERATOPS, with a high-resolution image from ExoFOP where one exists. SHERLOCK gives the number of detrended light curves in which that program recovers the period without being told it.
 
