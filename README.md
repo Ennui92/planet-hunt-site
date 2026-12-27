@@ -1,6 +1,6 @@
 # New transit signals in public TESS data
 
-This repository lists 19 transit signals found in public TESS photometry. 18 are additional periodic signals in stars that already host a known planet or a planet candidate. One is a pair of matching single transits with an unknown period. **All are planet candidates. None is confirmed or validated.** To our knowledge, 6 had not been presented as candidates before; thirteen are independent detections of signals reported first by others, who are credited below.
+This repository lists 19 transit signals found in public TESS photometry. 18 are additional periodic signals in stars that already host a known planet or a planet candidate. One is a pair of matching single transits with an unknown period. **All are planet candidates. None is confirmed or validated.** Five had not been presented as candidates anywhere we checked (NASA's TOI list, ExoFOP including its notes, NASA's archive, arXiv, Zenodo, other searchers' public projects and websites, and a web search; last checked 27 December 2026); if an earlier report turns up, we will credit it; fourteen are independent detections of signals reported first by others, who are credited below.
 
 Each signal has a report on Zenodo with the light curves, every test applied, the open questions and predicted transit times.
 
@@ -15,7 +15,7 @@ Each signal has a report on Zenodo with the light curves, every test applied, th
 | Star | TIC | Period (d) | Mid-transit (BJD TDB) | Depth (ppm) | Radius (R⊕) | Transits | S/N | FPP | SHERLOCK | Main open question | Report |
 |---|---|---|---|---|---|---|---|---|---|---|---|
 | TOI-1438 | 229650439 | 2.461784 ± 0.000008 | 2459673.7053 ± 0.0020 | 100 ± 11 | 0.88 ± 0.06 | 325 | 9.6 | 0.010 | 4/5 | Listed first by Bayesian Exoplanets (2026), then reported by Doos (2026). Sub-Earth radius, low S/N. | [Zenodo](https://doi.org/10.5281/zenodo.25283175) |
-| TOI-876 | 32497972 | 2.142798 ± 0.000003 | 2459892.2899 ± 0.0017 | 318 ± 36 | 1.10 ± 0.09 | 86 | 8.8 | 0.0041 | 5/5 | Low S/N. Decision rule for TESS Sector 110 published in advance. | [Zenodo](https://doi.org/10.5281/zenodo.25312708) |
+| TOI-876 | 32497972 | 2.142798 ± 0.000003 | 2459892.2899 ± 0.0017 | 318 ± 36 | 1.10 ± 0.09 | 86 | 8.8 | 0.0041 | 5/5 | Posted first by Optimismus (samuyoon, GitHub, 17 Dec 2026), five hours before us; independent detection. Low S/N. Decision rule for TESS Sector 110 published in advance. | [Zenodo](https://doi.org/10.5281/zenodo.25312708) |
 | TOI-6640 | 167654347 | 47.514397 ± 0.000091 | 2459688.7991 ± 0.0016 | 1384 ± 130 | 2.84 ± 0.25 | 19 | 10.7 | 0.016 | 1/5 | Listed first by Bayesian Exoplanets (2026). No high-resolution image exists. | [Zenodo](https://doi.org/10.5281/zenodo.25327938) |
 | LHS 1815 | 260004324 | 2.473408 ± 0.000002 | 2459686.1262 ± 0.0009 | 89 ± 10 | 0.48 ± 0.05 | 370 | 8.6 | 0.006 | 4/5 | Reported first by Rollo (2026). The two source-position tests disagree. | [Zenodo](https://doi.org/10.5281/zenodo.25294943) |
 | TOI-1812 | 207425167 | 2.220575 ± 0.000005 | 2459672.9625 ± 0.0010 | 258 ± 30 | 1.18 ± 0.13 | 164 | 8.8 | 0.014 | 3/5 | Listed first by Bayesian Exoplanets (2026), then reported by Daniel (2026). FPP at the usual validation limit. | [Zenodo](https://doi.org/10.5281/zenodo.25298215) |
